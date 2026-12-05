@@ -2,7 +2,10 @@
 name: collect
 on:
   schedule:
-    - cron: "30 22 * * *"   # 매일 07:30 KST (UTC 22:30)
+    # 월~금 07:07 KST와 예비 07:43 KST (UTC 일~목). 정각·30분은 GitHub가 붐벼 건너뛰는 일이 있어 피한다.
+    # 공휴일이면 collect.py가 아무것도 만들지 않고 끝난다.
+    - cron: "7 22 * * 0-4"
+    - cron: "43 22 * * 0-4"
   workflow_dispatch:
 permissions:
   contents: write
