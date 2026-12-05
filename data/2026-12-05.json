@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
  "weekday": "토",
- "collectedAt": "2026-12-05T21:51+09:00",
+ "collectedAt": "2026-12-05T21:53+09:00",
  "ilgin": {
   "ko": "계축",
   "hanja": "癸丑",
@@ -218,64 +218,34 @@
  "naverRanking": {
   "today": [
    {
-    "press": "YTN",
+    "press": "SBS",
     "rank": 1,
-    "title": "���� ķ���弭 SUV�� ��� 3�� ����...1�� �����2�� �λ�",
-    "url": "https://n.news.naver.com/article/052/0002442582"
+    "title": "\"�� ���ų��̡��Ӹ�ī�� ���� ī�޶�\" �����ۿ� '��Ĭ'",
+    "url": "https://n.news.naver.com/article/055/0001408277"
    },
    {
-    "press": "YTN",
+    "press": "SBS",
     "rank": 2,
-    "title": "'���־� �İ輳' ���� �� ���� ������...\"���� �ִ��� ��Ȳ �Ƴ�\"",
-    "url": "https://n.news.naver.com/article/052/0002442585"
+    "title": "\"�̰�����, ������ ����\"�������� ������ ����ȣ �߾�",
+    "url": "https://n.news.naver.com/article/055/0001408337"
    },
    {
-    "press": "YTN",
+    "press": "SBS",
     "rank": 3,
-    "title": "\"�𸥴� ����� �ȳ���\" 260ȸ...'���� ����' ��� ��",
-    "url": "https://n.news.naver.com/article/052/0002442580"
+    "title": "�ҳ� �ٵ� �� ä ������ȥ�� �ͳ� �������� ������",
+    "url": "https://n.news.naver.com/article/055/0001408342"
    },
    {
-    "press": "YTN",
+    "press": "SBS",
     "rank": 4,
-    "title": "'����ȣ' ���� ����...\"�λ� ����, �����ؾ�\" vs \"������ ��ġ����\"",
-    "url": "https://n.news.naver.com/article/052/0002442579"
+    "title": "���� �̷��� �ܿ� ���������ϱ��� 120mm �� ������",
+    "url": "https://n.news.naver.com/article/055/0001408335"
    },
    {
-    "press": "YTN",
+    "press": "SBS",
     "rank": 5,
-    "title": "'��' �ϸ鼭 ȭ��...���� �������� ȭ��� 2�� ����",
-    "url": "https://n.news.naver.com/article/052/0002442573"
-   },
-   {
-    "press": "KBS",
-    "rank": 1,
-    "title": "��ȸ�� �׸��ΰ� �; �ߴ��� AI�� ������ �����̿��䡱����������? [�����ѹ�]",
-    "url": "https://n.news.naver.com/article/056/0012307492"
-   },
-   {
-    "press": "KBS",
-    "rank": 2,
-    "title": "��3�� ������ �� �Դٰ��������� ���� �ܼӿ��� 600�� �� ����",
-    "url": "https://n.news.naver.com/article/056/0012307480"
-   },
-   {
-    "press": "KBS",
-    "rank": 3,
-    "title": "���ѱ��� �̷� �� �˾Ҵµ����������� ������, ���ı���? [�����ѹ�]",
-    "url": "https://n.news.naver.com/article/056/0012307459"
-   },
-   {
-    "press": "KBS",
-    "rank": 4,
-    "title": "�� ����� �������� ������ �ؿ켱���� ���� ���Ϳ��� �õ����ɰ��� ������",
-    "url": "https://n.news.naver.com/article/056/0012307504"
-   },
-   {
-    "press": "KBS",
-    "rank": 5,
-    "title": "���������Ǵ� �з� ������ ����ȣ �ĺ���, �߼�û�� ���ߴ���",
-    "url": "https://n.news.naver.com/article/056/0012307502"
+    "title": "ķ���� ��ģ SUV�� 6�� ������\"�ٴڿ� �ɾ� �� �ô�\"",
+    "url": "https://n.news.naver.com/article/055/0001408341"
    },
    {
     "press": "MBC",
@@ -338,37 +308,97 @@
     "url": "https://n.news.naver.com/article/437/0000524126"
    },
    {
-    "press": "SBS",
+    "press": "YTN",
     "rank": 1,
-    "title": "\"�� ���ų��̡��Ӹ�ī�� ���� ī�޶�\" �����ۿ� '��Ĭ'",
-    "url": "https://n.news.naver.com/article/055/0001408277"
+    "title": "���� ķ���弭 SUV�� ��� 3�� ����...1�� �����2�� �λ�",
+    "url": "https://n.news.naver.com/article/052/0002442582"
    },
    {
-    "press": "SBS",
+    "press": "YTN",
     "rank": 2,
-    "title": "\"�̰�����, ������ ����\"�������� ������ ����ȣ �߾�",
-    "url": "https://n.news.naver.com/article/055/0001408337"
+    "title": "'���־� �İ輳' ���� �� ���� ������...\"���� �ִ��� ��Ȳ �Ƴ�\"",
+    "url": "https://n.news.naver.com/article/052/0002442585"
    },
    {
-    "press": "SBS",
+    "press": "YTN",
     "rank": 3,
-    "title": "�ҳ� �ٵ� �� ä ������ȥ�� �ͳ� �������� ������",
-    "url": "https://n.news.naver.com/article/055/0001408342"
+    "title": "\"�𸥴� ����� �ȳ���\" 260ȸ...'���� ����' ��� ��",
+    "url": "https://n.news.naver.com/article/052/0002442580"
    },
    {
-    "press": "SBS",
+    "press": "YTN",
     "rank": 4,
-    "title": "���� �̷��� �ܿ� ���������ϱ��� 120mm �� ������",
-    "url": "https://n.news.naver.com/article/055/0001408335"
+    "title": "'����ȣ' ���� ����...\"�λ� ����, �����ؾ�\" vs \"������ ��ġ����\"",
+    "url": "https://n.news.naver.com/article/052/0002442579"
    },
    {
-    "press": "SBS",
+    "press": "YTN",
     "rank": 5,
-    "title": "ķ���� ��ģ SUV�� 6�� ������\"�ٴڿ� �ɾ� �� �ô�\"",
-    "url": "https://n.news.naver.com/article/055/0001408341"
+    "title": "'��' �ϸ鼭 ȭ��...���� �������� ȭ��� 2�� ����",
+    "url": "https://n.news.naver.com/article/052/0002442573"
+   },
+   {
+    "press": "KBS",
+    "rank": 1,
+    "title": "��ȸ�� �׸��ΰ� �; �ߴ��� AI�� ������ �����̿��䡱����������? [�����ѹ�]",
+    "url": "https://n.news.naver.com/article/056/0012307492"
+   },
+   {
+    "press": "KBS",
+    "rank": 2,
+    "title": "��3�� ������ �� �Դٰ��������� ���� �ܼӿ��� 600�� �� ����",
+    "url": "https://n.news.naver.com/article/056/0012307480"
+   },
+   {
+    "press": "KBS",
+    "rank": 3,
+    "title": "���ѱ��� �̷� �� �˾Ҵµ����������� ������, ���ı���? [�����ѹ�]",
+    "url": "https://n.news.naver.com/article/056/0012307459"
+   },
+   {
+    "press": "KBS",
+    "rank": 4,
+    "title": "�� ����� �������� ������ �ؿ켱���� ���� ���Ϳ��� �õ����ɰ��� ������",
+    "url": "https://n.news.naver.com/article/056/0012307504"
+   },
+   {
+    "press": "KBS",
+    "rank": 5,
+    "title": "���������Ǵ� �з� ������ ����ȣ �ĺ���, �߼�û�� ���ߴ���",
+    "url": "https://n.news.naver.com/article/056/0012307502"
    }
   ],
   "yesterday": [
+   {
+    "press": "MBC",
+    "rank": 1,
+    "title": "���� Ȳ \"�ٸ��� Ȳ�� ���� �ʱ��� �����补����� ���� �Ƴ�\"",
+    "url": "https://n.news.naver.com/article/214/0001539906"
+   },
+   {
+    "press": "MBC",
+    "rank": 2,
+    "title": "ĳ���� ��� ���� \"��� ����XX ����\" ź���� ����",
+    "url": "https://n.news.naver.com/article/214/0001539835"
+   },
+   {
+    "press": "MBC",
+    "rank": 3,
+    "title": "6���� ���� Ǯ���� �輼�ǡ����� ���� '��Ʃ�� ����'",
+    "url": "https://n.news.naver.com/article/214/0001539936"
+   },
+   {
+    "press": "MBC",
+    "rank": 4,
+    "title": "[�ܵ�] �ƽþȰ��� ����Ư�� '����' �ǰ����ø��� 3�� ������ ����",
+    "url": "https://n.news.naver.com/article/214/0001539877"
+   },
+   {
+    "press": "MBC",
+    "rank": 5,
+    "title": "���� �߱� \"����� �з� ��Ź���ǿ��� ��� ����\" ����ȣ ����",
+    "url": "https://n.news.naver.com/article/214/0001540011"
+   },
    {
     "press": "KBS",
     "rank": 1,
@@ -430,66 +460,6 @@
     "url": "https://n.news.naver.com/article/437/0000523995"
    },
    {
-    "press": "SBS",
-    "rank": 1,
-    "title": "5õ�� ��¥���� 260�� �������߰����Ϳ� �ö�� '����� �Ź�' ��ü",
-    "url": "https://n.news.naver.com/article/055/0001408106"
-   },
-   {
-    "press": "SBS",
-    "rank": 2,
-    "title": "\"���� �� ���ϴ�!\" ����ǳ��'�ƽþȰ���' ������",
-    "url": "https://n.news.naver.com/article/055/0001407918"
-   },
-   {
-    "press": "SBS",
-    "rank": 3,
-    "title": "\"���� ���� �ɰԿ�\"����� ���� ���� ���� �밨�� ����",
-    "url": "https://n.news.naver.com/article/055/0001408000"
-   },
-   {
-    "press": "SBS",
-    "rank": 4,
-    "title": "�ֻ�׿� '����' ���� ����?��\"�ǻ絵 ����\" ���",
-    "url": "https://n.news.naver.com/article/055/0001407988"
-   },
-   {
-    "press": "SBS",
-    "rank": 5,
-    "title": "������ ���б� ������ �����ڴ� 35�� ����С�����, �Ż����",
-    "url": "https://n.news.naver.com/article/055/0001408166"
-   },
-   {
-    "press": "MBC",
-    "rank": 1,
-    "title": "���� Ȳ \"�ٸ��� Ȳ�� ���� �ʱ��� �����补����� ���� �Ƴ�\"",
-    "url": "https://n.news.naver.com/article/214/0001539906"
-   },
-   {
-    "press": "MBC",
-    "rank": 2,
-    "title": "ĳ���� ��� ���� \"��� ����XX ����\" ź���� ����",
-    "url": "https://n.news.naver.com/article/214/0001539835"
-   },
-   {
-    "press": "MBC",
-    "rank": 3,
-    "title": "6���� ���� Ǯ���� �輼�ǡ����� ���� '��Ʃ�� ����'",
-    "url": "https://n.news.naver.com/article/214/0001539936"
-   },
-   {
-    "press": "MBC",
-    "rank": 4,
-    "title": "[�ܵ�] �ƽþȰ��� ����Ư�� '����' �ǰ����ø��� 3�� ������ ����",
-    "url": "https://n.news.naver.com/article/214/0001539877"
-   },
-   {
-    "press": "MBC",
-    "rank": 5,
-    "title": "���� �߱� \"����� �з� ��Ź���ǿ��� ��� ����\" ����ȣ ����",
-    "url": "https://n.news.naver.com/article/214/0001540011"
-   },
-   {
     "press": "YTN",
     "rank": 1,
     "title": "\"������ ������\" YTN����Ÿ�� ��ݴ� ȭ��...'����� �ڹ���' ö�ŵ� [��Ŀ����Ʈ]",
@@ -518,6 +488,36 @@
     "rank": 5,
     "title": "���� '��� ���α� ħ��' ������ 2�� ����...1���� ¡�� 30��",
     "url": "https://n.news.naver.com/article/052/0002441986"
+   },
+   {
+    "press": "SBS",
+    "rank": 1,
+    "title": "5õ�� ��¥���� 260�� �������߰����Ϳ� �ö�� '����� �Ź�' ��ü",
+    "url": "https://n.news.naver.com/article/055/0001408106"
+   },
+   {
+    "press": "SBS",
+    "rank": 2,
+    "title": "\"���� �� ���ϴ�!\" ����ǳ��'�ƽþȰ���' ������",
+    "url": "https://n.news.naver.com/article/055/0001407918"
+   },
+   {
+    "press": "SBS",
+    "rank": 3,
+    "title": "\"���� ���� �ɰԿ�\"����� ���� ���� ���� �밨�� ����",
+    "url": "https://n.news.naver.com/article/055/0001408000"
+   },
+   {
+    "press": "SBS",
+    "rank": 4,
+    "title": "�ֻ�׿� '����' ���� ����?��\"�ǻ絵 ����\" ���",
+    "url": "https://n.news.naver.com/article/055/0001407988"
+   },
+   {
+    "press": "SBS",
+    "rank": 5,
+    "title": "������ ���б� ������ �����ڴ� 35�� ����С�����, �Ż����",
+    "url": "https://n.news.naver.com/article/055/0001408166"
    }
   ]
  }
