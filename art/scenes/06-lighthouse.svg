@@ -1,0 +1,17 @@
+<!-- 명화 바탕 장면 06 등대: 등대 불빛 줄기가 좌우로 천천히 돌며 바다를 비추고, 멀리 배의 불빛이 깜빡인다 -->
+<svg class="art" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="s6b" x1="812" y1="200" x2="0" y2="320" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFE29A" stop-opacity=".6"/><stop offset="1" stop-color="#FFE29A" stop-opacity="0"/></linearGradient>
+    <radialGradient id="s6g"><stop offset="0" stop-color="#FFF1C2" stop-opacity="1"/><stop offset="1" stop-color="#FFD86B" stop-opacity="0"/></radialGradient>
+    <filter id="s6f" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <image href="bg/06-lighthouse.webp" width="1024" height="1536"/>
+  <polygon class="sweep" points="812,194 0,215 0,420 812,208" fill="url(#s6b)" filter="url(#s6f)"/>
+  <circle class="pulse" cx="812" cy="200" r="48" fill="url(#s6g)" style="animation-duration:3.5s"/>
+  <circle class="flick" cx="172" cy="490" r="14" fill="url(#s6g)" style="animation-duration:2.4s"/>
+  <g fill="#EEF3F8">
+    <circle class="spray" cx="770" cy="470" r="3"/>
+    <circle class="spray" cx="820" cy="430" r="3" style="animation-delay:-1.2s"/>
+    <circle class="spray" cx="520" cy="490" r="2.5" style="animation-delay:-2.3s"/>
+  </g>
+</svg>

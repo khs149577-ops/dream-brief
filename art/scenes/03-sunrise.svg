@@ -1,0 +1,19 @@
+<!-- 명화 바탕 장면 03 해돋이: 해 둘레 빛이 퍼지고, 물에 비친 빛줄기가 반짝이며, 항구 창불이 일렁인다 -->
+<svg class="art" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs><filter id="s3f" x="-30%" y="-200%" width="160%" height="500%"><feGaussianBlur stdDeviation="2.5"/></filter><radialGradient id="s3g"><stop offset="0" stop-color="#FF9B4A" stop-opacity=".9"/><stop offset=".4" stop-color="#FF7A2E" stop-opacity=".35"/><stop offset="1" stop-color="#FF7A2E" stop-opacity="0"/></radialGradient></defs>
+  <image href="bg/03-sunrise.webp" width="1024" height="1536"/>
+  <circle class="pulse" cx="571" cy="245" r="120" fill="url(#s3g)" style="animation-duration:6s"/>
+  <g fill="#FFB36B" filter="url(#s3f)">
+    <rect class="glint" x="548" y="372" width="46" height="5" rx="2.5"/>
+    <rect class="glint" x="556" y="408" width="34" height="4" rx="2" style="animation-delay:-.5s"/>
+    <rect class="glint" x="542" y="446" width="52" height="5" rx="2.5" style="animation-delay:-1.1s"/>
+    <rect class="glint" x="560" y="486" width="30" height="4" rx="2" style="animation-delay:-1.7s"/>
+    <rect class="glint" x="546" y="526" width="44" height="5" rx="2.5" style="animation-delay:-.8s"/>
+    <rect class="glint" x="558" y="572" width="36" height="4" rx="2" style="animation-delay:-2.1s"/>
+    <rect class="glint" x="552" y="618" width="40" height="4" rx="2" style="animation-delay:-1.4s"/>
+  </g>
+  <g fill="#FF9B4A">
+    <circle class="flick" cx="80" cy="322" r="7" opacity=".5" filter="url(#s3f)"/>
+    <circle class="flick" cx="252" cy="330" r="6" opacity=".5" filter="url(#s3f)" style="animation-delay:-1.3s"/>
+  </g>
+</svg>

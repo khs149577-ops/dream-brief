@@ -1,0 +1,23 @@
+<!-- 명화 바탕 장면 10 학: 학 둘레에 은은한 빛이 감돌고, 은하수 별이 반짝이며, 금빛 소용돌이 무늬가 번갈아 빛난다 -->
+<svg class="art" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs>
+    <radialGradient id="s10w"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".35"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="s10g"><stop offset="0" stop-color="#FFE29A" stop-opacity=".9"/><stop offset="1" stop-color="#FFD86B" stop-opacity="0"/></radialGradient>
+    <g id="s10s"><ellipse rx="16" ry="1.6" fill="#FFF3C4"/><ellipse rx="1.6" ry="16" fill="#FFF3C4"/><circle r="7" fill="url(#s10g)"/></g>
+  </defs>
+  <image href="bg/10-crane.webp" width="1024" height="1536"/>
+  <ellipse class="pulse" cx="510" cy="290" rx="260" ry="190" fill="url(#s10w)" style="animation-duration:7s"/>
+  <use class="tw" href="#s10s" x="760" y="110"/>
+  <use class="tw" href="#s10s" x="880" y="60" style="animation-delay:-1.1s;animation-duration:3.8s"/>
+  <use class="tw" href="#s10s" x="640" y="215" style="animation-delay:-2s;animation-duration:2.6s"/>
+  <use class="tw" href="#s10s" x="250" y="345" style="animation-delay:-.6s"/>
+  <use class="tw" href="#s10s" x="140" y="430" style="animation-delay:-1.7s;animation-duration:3.4s"/>
+  <use class="tw" href="#s10s" x="960" y="200" style="animation-delay:-2.5s;animation-duration:4s"/>
+  <g>
+    <circle class="glint" cx="210" cy="105" r="38" fill="url(#s10g)"/>
+    <circle class="glint" cx="358" cy="62" r="26" fill="url(#s10g)" style="animation-delay:-.9s"/>
+    <circle class="glint" cx="972" cy="312" r="30" fill="url(#s10g)" style="animation-delay:-1.6s"/>
+    <circle class="glint" cx="790" cy="425" r="30" fill="url(#s10g)" style="animation-delay:-.4s"/>
+    <circle class="glint" cx="545" cy="530" r="24" fill="url(#s10g)" style="animation-delay:-2.1s"/>
+  </g>
+</svg>

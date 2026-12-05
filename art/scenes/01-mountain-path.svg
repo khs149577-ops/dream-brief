@@ -1,0 +1,21 @@
+<!-- 명화 바탕 장면 01 산길: 등불 빛이 산길을 따라 정자까지 오르고, 지나온 길이 금빛으로 채워지며 달빛이 숨 쉰다 -->
+<svg class="art" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs>
+    <radialGradient id="s1g"><stop offset="0" stop-color="#FFE7A3" stop-opacity=".9"/><stop offset="1" stop-color="#FFE7A3" stop-opacity="0"/></radialGradient>
+    <filter id="s1b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <image href="bg/01-mountain-path.webp" width="1024" height="1536"/>
+  <circle class="pulse" cx="862" cy="98" r="80" fill="url(#s1g)" opacity=".4"/>
+  <path id="s1p" d="M322,438 C370,425 410,400 440,378 C470,360 500,350 525,320 C545,298 575,290 590,262 C605,238 640,225 660,210 C675,198 684,192 688,188" fill="none" stroke="#FFD86B" stroke-width="4" stroke-linecap="round" filter="url(#s1b)" opacity=".75" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+    <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;.75;1" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".75;.75;0" keyTimes="0;.85;1" dur="12s" repeatCount="indefinite"/>
+  </path>
+  <g>
+    <circle r="22" fill="url(#s1g)"/><circle r="5" fill="#FFF1C2"/>
+    <animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.75;1" calcMode="linear"><mpath href="#s1p"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.05;.78;.86" dur="12s" repeatCount="indefinite"/>
+  </g>
+  <circle cx="686" cy="176" r="46" fill="url(#s1g)" opacity="0">
+    <animate attributeName="opacity" values="0;0;.95;0" keyTimes="0;.72;.8;1" dur="12s" repeatCount="indefinite"/>
+  </circle>
+</svg>

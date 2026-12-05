@@ -18,6 +18,14 @@ RANK_URL = "https://news.naver.com/main/ranking/popularDay.naver"
 PRESS = ["연합뉴스", "KBS", "SBS", "MBC", "JTBC", "YTN", "조선일보", "중앙일보", "동아일보", "한겨레", "경향신문",
          "한국일보", "한국경제", "매일경제", "머니투데이", "서울경제", "이데일리", "파이낸셜뉴스", "뉴시스", "뉴스1", "연합뉴스TV"]
 PERSONAL = re.compile(r"어촌\s*정착|귀농|귀어|영화제|축제|관광객|여행사")
+# 머리 명화 그림 2주(월~금 10칸) 요일표. 2026-12-07(월)이 1주차 월요일. 토·일은 그 주 금요일 그림을 쓴다.
+PAINTING_ANCHOR = date(2026, 12, 7)
+PAINTINGS = [  # (파일 이름, 주제)
+    ("03-sunrise", "희망·새 출발"), ("02-seed", "시작·성장"), ("01-mountain-path", "끈기·꾸준함"),
+    ("04-wave", "도전·용기"), ("05-shooting-star", "행운·소망"),
+    ("06-lighthouse", "방향·믿음"), ("09-geese", "동행·협력"), ("07-plum", "위기 극복·인내"),
+    ("10-crane", "꿈·도약"), ("08-harvest", "결실·보람"),
+]
 
 
 def get(url):
@@ -105,10 +113,17 @@ def ilgin(day):
     return {"ko": gan[n % 10] + ji[n % 12], "hanja": gan_h[n % 10] + ji_h[n % 12], "branch": ji[n % 12]}
 
 
+def painting(day):
+    week = ((day - PAINTING_ANCHOR).days // 7) % 2  # 0 = 1주차, 1 = 2주차
+    slot = week * 5 + min(day.weekday(), 4)  # 토·일은 금요일 칸
+    name, theme = PAINTINGS[slot]
+    return {"file": name, "theme": theme, "week": week + 1, "slot": slot + 1}
+
+
 def main():
     today = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.now(KST).date()
     data = {"date": today.isoformat(), "weekday": "월화수목금토일"[today.weekday()],
-            "collectedAt": datetime.now(KST).isoformat(timespec="minutes"), "ilgin": ilgin(today), "errors": []}
+            "collectedAt": datetime.now(KST).isoformat(timespec="minutes"), "ilgin": ilgin(today), "painting": painting(today), "errors": []}
     try:
         data["grants"] = grants(today)
     except Exception as e:

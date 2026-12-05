@@ -1,0 +1,29 @@
+<!-- 명화 바탕 장면 07 매화: 눈송이가 천천히 내리고, 매화 꽃에 빛이 번갈아 피며, 달빛과 고목 속 불빛이 은은하다 -->
+<svg class="art" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs>
+    <radialGradient id="s7g"><stop offset="0" stop-color="#FFE7A3" stop-opacity=".85"/><stop offset="1" stop-color="#FFE7A3" stop-opacity="0"/></radialGradient>
+    <radialGradient id="s7r"><stop offset="0" stop-color="#FF8A8A" stop-opacity=".8"/><stop offset="1" stop-color="#FF6B6B" stop-opacity="0"/></radialGradient>
+  </defs>
+  <image href="bg/07-plum.webp" width="1024" height="1536"/>
+  <circle class="pulse" cx="860" cy="108" r="90" fill="url(#s7g)" style="animation-duration:6s"/>
+  <circle class="flick" cx="165" cy="372" r="34" fill="url(#s7g)" opacity=".5"/>
+  <circle class="pulse soft" cx="375" cy="148" r="34" fill="url(#s7g)"/>
+  <circle class="pulse soft" cx="465" cy="207" r="30" fill="url(#s7g)" style="animation-delay:-1.4s"/>
+  <circle class="pulse soft" cx="752" cy="352" r="36" fill="url(#s7r)" style="animation-delay:-2.6s"/>
+  <circle class="pulse soft" cx="792" cy="398" r="32" fill="url(#s7r)" style="animation-delay:-.7s"/>
+  <circle class="pulse soft" cx="830" cy="452" r="26" fill="url(#s7g)" style="animation-delay:-3.4s"/>
+  <g fill="#F2F5FA">
+    <circle class="snow" cx="120" cy="20" r="4"/>
+    <circle class="snow" cx="290" cy="0" r="3" style="animation-delay:-1s"/>
+    <circle class="snow" cx="420" cy="60" r="3.5" style="animation-delay:-2.2s"/>
+    <circle class="snow" cx="560" cy="10" r="4" style="animation-delay:-3.1s"/>
+    <circle class="snow" cx="660" cy="120" r="3" style="animation-delay:-4.3s"/>
+    <circle class="snow" cx="760" cy="30" r="3.5" style="animation-delay:-5.2s"/>
+    <circle class="snow" cx="900" cy="80" r="3" style="animation-delay:-.4s"/>
+    <circle class="snow" cx="980" cy="0" r="4" style="animation-delay:-2.8s"/>
+    <circle class="snow" cx="220" cy="140" r="2.5" style="animation-delay:-6s"/>
+    <circle class="snow" cx="600" cy="200" r="2.5" style="animation-delay:-3.7s"/>
+    <circle class="snow" cx="40" cy="90" r="3" style="animation-delay:-4.9s"/>
+    <circle class="snow" cx="840" cy="210" r="2.5" style="animation-delay:-1.7s"/>
+  </g>
+</svg>

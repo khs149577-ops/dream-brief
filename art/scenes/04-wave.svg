@@ -1,0 +1,18 @@
+<!-- 명화 바탕 장면 04 파도: 파도 끝에서 물보라가 흩날리고, 초승달이 은은하게 빛난다 -->
+<svg class="art" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs><radialGradient id="s4g"><stop offset="0" stop-color="#FFE7A3" stop-opacity=".7"/><stop offset="1" stop-color="#FFE7A3" stop-opacity="0"/></radialGradient></defs>
+  <image href="bg/04-wave.webp" width="1024" height="1536"/>
+  <circle class="pulse" cx="868" cy="78" r="80" fill="url(#s4g)" style="animation-duration:6s"/>
+  <g fill="#EEF3F8">
+    <circle class="spray" cx="560" cy="120" r="4"/>
+    <circle class="spray" cx="610" cy="160" r="3.5" style="animation-delay:-.5s"/>
+    <circle class="spray" cx="640" cy="205" r="3" style="animation-delay:-1s"/>
+    <circle class="spray" cx="520" cy="90" r="3" style="animation-delay:-1.5s"/>
+    <circle class="spray" cx="660" cy="250" r="3.5" style="animation-delay:-2s"/>
+    <circle class="spray" cx="590" cy="290" r="3" style="animation-delay:-2.5s"/>
+    <circle class="spray" cx="470" cy="60" r="3.5" style="animation-delay:-3s"/>
+    <circle class="spray" cx="980" cy="350" r="3" style="animation-delay:-.8s"/>
+    <circle class="spray" cx="930" cy="390" r="3" style="animation-delay:-2.2s"/>
+    <circle class="spray" cx="760" cy="500" r="3" style="animation-delay:-1.3s"/>
+  </g>
+</svg>

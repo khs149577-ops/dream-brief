@@ -1,0 +1,20 @@
+<!-- 명화 바탕 장면 08 결실: 보름달 빛이 숨 쉬듯 퍼지고, 볏단 사이로 반딧불 같은 금빛이 떠오르며, 농가 창불이 일렁인다 -->
+<svg class="art" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs>
+    <radialGradient id="s8g"><stop offset="0" stop-color="#FFE29A" stop-opacity=".75"/><stop offset=".45" stop-color="#FFC857" stop-opacity=".25"/><stop offset="1" stop-color="#FFC857" stop-opacity="0"/></radialGradient>
+    <radialGradient id="s8w"><stop offset="0" stop-color="#FFB347" stop-opacity=".9"/><stop offset="1" stop-color="#FFB347" stop-opacity="0"/></radialGradient>
+  </defs>
+  <image href="bg/08-harvest.webp" width="1024" height="1536"/>
+  <circle class="pulse" cx="520" cy="183" r="170" fill="url(#s8g)" style="animation-duration:7s"/>
+  <circle class="flick" cx="809" cy="413" r="18" fill="url(#s8w)"/>
+  <circle class="flick" cx="760" cy="420" r="12" fill="url(#s8w)" style="animation-delay:-1.5s"/>
+  <g fill="#FFD86B">
+    <circle class="rise" cx="150" cy="560" r="3.5"/>
+    <circle class="rise" cx="240" cy="540" r="3" style="animation-delay:-1.5s"/>
+    <circle class="rise" cx="320" cy="500" r="2.5" style="animation-delay:-3s"/>
+    <circle class="rise" cx="500" cy="530" r="3.5" style="animation-delay:-4.5s"/>
+    <circle class="rise" cx="580" cy="545" r="3" style="animation-delay:-.8s"/>
+    <circle class="rise" cx="700" cy="520" r="2.5" style="animation-delay:-2.3s"/>
+    <circle class="rise" cx="80" cy="520" r="3" style="animation-delay:-3.8s"/>
+  </g>
+</svg>

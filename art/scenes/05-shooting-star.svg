@@ -1,0 +1,24 @@
+<!-- 명화 바탕 장면 05 별똥별: 별들이 각자 박자로 반짝이고, 가끔 새 별똥별이 하늘을 가로지르며, 마을 창불이 일렁인다 -->
+<svg class="art" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs>
+    <radialGradient id="s5g"><stop offset="0" stop-color="#FFF3C4" stop-opacity="1"/><stop offset="1" stop-color="#FFD86B" stop-opacity="0"/></radialGradient>
+    <linearGradient id="s5t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF3C4"/><stop offset="1" stop-color="#FFD86B" stop-opacity="0"/></linearGradient>
+    <g id="s5s"><ellipse rx="24" ry="2" fill="#FFF3C4"/><ellipse rx="2" ry="24" fill="#FFF3C4"/><circle r="16" fill="url(#s5g)"/></g>
+  </defs>
+  <image href="bg/05-shooting-star.webp" width="1024" height="1536"/>
+  <use class="tw" href="#s5s" x="127" y="72"/>
+  <use class="tw" href="#s5s" x="852" y="75" style="animation-delay:-1.2s;animation-duration:4s"/>
+  <use class="tw" href="#s5s" x="300" y="140" style="animation-delay:-.7s;animation-duration:2.6s"/>
+  <use class="tw" href="#s5s" x="518" y="35" style="animation-delay:-2s"/>
+  <use class="tw" href="#s5s" x="960" y="182" style="animation-delay:-1.6s;animation-duration:3.6s"/>
+  <use class="tw" href="#s5s" x="405" y="307" style="animation-delay:-.3s;animation-duration:2.8s"/>
+  <use class="tw" href="#s5s" x="115" y="280" style="animation-delay:-2.4s;animation-duration:3.4s"/>
+  <g class="meteor"><g transform="translate(860,8) rotate(-33.7)"><rect x="0" y="-3" width="170" height="6" rx="3" fill="url(#s5t)"/><circle r="9" fill="url(#s5g)"/></g></g>
+  <g class="meteor" style="animation-delay:-4.5s"><g transform="translate(1010,110) rotate(-33.7)"><rect x="0" y="-2.5" width="130" height="5" rx="2.5" fill="url(#s5t)"/><circle r="7" fill="url(#s5g)"/></g></g>
+  <g fill="#FFB347">
+    <circle class="flick" cx="737" cy="372" r="9" opacity=".6"/>
+    <circle class="flick" cx="762" cy="372" r="9" opacity=".6" style="animation-delay:-.9s"/>
+    <circle class="flick" cx="865" cy="372" r="8" opacity=".6" style="animation-delay:-1.8s"/>
+    <circle class="flick" cx="618" cy="384" r="8" opacity=".6" style="animation-delay:-2.4s"/>
+  </g>
+</svg>

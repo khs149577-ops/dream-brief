@@ -1,0 +1,22 @@
+<!-- 명화 바탕 장면 02 새싹: 새싹 빛이 피어오르고, 씨앗이 손끝에서 흩어지며, 빛 알갱이가 떠오른다 -->
+<svg class="art" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs><radialGradient id="s2g"><stop offset="0" stop-color="#FFE7A3" stop-opacity=".85"/><stop offset="1" stop-color="#FFE7A3" stop-opacity="0"/></radialGradient></defs>
+  <image href="bg/02-seed.webp" width="1024" height="1536"/>
+  <ellipse class="pulse" cx="300" cy="318" rx="150" ry="40" fill="url(#s2g)" opacity=".35" style="animation-duration:8s"/>
+  <circle class="pulse soft" cx="183" cy="482" r="34" fill="url(#s2g)"/>
+  <circle class="pulse soft" cx="348" cy="492" r="28" fill="url(#s2g)" style="animation-delay:-1.6s"/>
+  <circle class="pulse soft" cx="541" cy="506" r="22" fill="url(#s2g)" style="animation-delay:-3.2s"/>
+  <g fill="#FFE9B0">
+    <circle class="fall" cx="700" cy="326" r="3"/>
+    <circle class="fall" cx="694" cy="330" r="2.5" style="animation-delay:-.6s"/>
+    <circle class="fall" cx="704" cy="332" r="2.5" style="animation-delay:-1.2s"/>
+    <circle class="fall" cx="690" cy="324" r="2" style="animation-delay:-1.8s"/>
+    <circle class="fall" cx="698" cy="336" r="2" style="animation-delay:-2.3s"/>
+  </g>
+  <g fill="#FFD86B">
+    <circle class="rise" cx="180" cy="470" r="3.5"/>
+    <circle class="rise" cx="352" cy="482" r="3" style="animation-delay:-2s"/>
+    <circle class="rise" cx="540" cy="498" r="3" style="animation-delay:-4s"/>
+    <circle class="rise" cx="200" cy="490" r="2.5" style="animation-delay:-3s"/>
+  </g>
+</svg>

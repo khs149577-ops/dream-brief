@@ -1,0 +1,21 @@
+<!-- 명화 바탕 장면 09 기러기: 멀리서 작은 기러기 떼가 줄지어 하늘을 건너고, 달빛이 숨 쉬며, 배의 등불과 물빛이 일렁인다 -->
+<svg class="art" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs>
+    <radialGradient id="s9g"><stop offset="0" stop-color="#F3F1E4" stop-opacity=".75"/><stop offset="1" stop-color="#F3F1E4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="s9l"><stop offset="0" stop-color="#FFB347" stop-opacity=".95"/><stop offset="1" stop-color="#FFB347" stop-opacity="0"/></radialGradient>
+    <path id="s9b" d="M-9,-3 Q-4,-6 0,0 Q4,-6 9,-3" fill="none" stroke="#D9DEE8" stroke-width="2" stroke-linecap="round"/>
+  </defs>
+  <image href="bg/09-geese.webp" width="1024" height="1536"/>
+  <circle class="pulse" cx="509" cy="92" r="70" fill="url(#s9g)" style="animation-duration:6s"/>
+  <circle class="flick" cx="741" cy="500" r="20" fill="url(#s9l)"/>
+  <g fill="#FFB347">
+    <rect class="glint" x="730" y="548" width="22" height="3" rx="1.5"/>
+    <rect class="glint" x="733" y="574" width="16" height="3" rx="1.5" style="animation-delay:-.9s"/>
+    <rect class="glint" x="731" y="600" width="20" height="3" rx="1.5" style="animation-delay:-1.7s"/>
+  </g>
+  <g class="drift" opacity=".85">
+    <use href="#s9b" x="1060" y="300"/>
+    <use href="#s9b" x="1080" y="288"/><use href="#s9b" x="1080" y="312"/>
+    <use href="#s9b" x="1100" y="276"/><use href="#s9b" x="1100" y="324"/>
+  </g>
+</svg>
