@@ -1,7 +1,7 @@
 # 드림솔루션 사업자 아침 브리핑: 매일 작성 지침
 
 이 저장소는 드림솔루션이 일반 사업자(예비창업자·개인사업자·법인사업자)에게 공통으로 보내는 **순수 정보성** 아침 브리핑을 매일 한 장씩 만들어 GitHub Pages로 게시한다.
-게시 주소: https://khs149577-ops.github.io/dream-brief/ (항상 오늘 것), https://khs149577-ops.github.io/dream-brief/YYYY-MM-DD.html (날짜별)
+게시 주소: https://brief.dreamsolution.ai.kr/ (항상 오늘 것), https://brief.dreamsolution.ai.kr/YYYY-MM-DD.html (날짜별)
 
 ## 매일 할 일 (순서대로)
 
