@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-05",
+ "weekday": "토",
+ "collectedAt": "2026-12-05T21:51+09:00",
+ "ilgin": {
+  "ko": "계축",
+  "hanja": "癸丑",
+  "branch": "축"
+ },
+ "errors": [],
+ "grants": {
+  "new": [
+   {
+    "title": "[충남] 공주시 2027년 농산물 유통시설 현대화 지원사업 공고",
+    "deadline": "2026-12-07",
+    "dday": 2,
+    "org": "충청남도",
+    "amount": "500백만원 이하",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128110",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "2026년 2차 해외 온라인 플랫폼 판로지원 사업 참여 소상공인 통합 공고",
+    "deadline": "2026-12-08",
+    "dday": 3,
+    "org": "중소벤처기업부",
+    "amount": null,
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128092",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "2026년 해외 온라인 플랫폼 판로지원 소상공인 2차 모집(통합공고)",
+    "deadline": "2026-12-08",
+    "dday": 3,
+    "org": "소상공인시장진흥공단(소진공)",
+    "amount": null,
+    "url": "https://www.sbiz24.kr/#/pbanc/864",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "[전남광주] 2027년 농식품 제조ㆍ가공 통합 지원사업 대상자 모집 공고",
+    "deadline": "2026-12-10",
+    "dday": 5,
+    "org": "전남광주통합특별시",
+    "amount": "5천만원 이상",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128151",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "[경기] 남부권 2026년 4차 중소기업 개발생산판로 맞춤형 지원사업 통합 공고",
+    "deadline": "2026-12-14",
+    "dday": 9,
+    "org": "경기도",
+    "amount": "2천만원 한도",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128175",
+    "registered": "2026-11-30"
+   }
+  ],
+  "closing": [
+   {
+    "title": "[전남광주] 여수시 2027년 수산물 소형저온저장시설사업 사업신청자 모집 공고",
+    "deadline": "2026-12-07",
+    "dday": 2,
+    "org": "전남광주통합특별시",
+    "amount": "최대 15000천원",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128053",
+    "registered": "2026-11-23"
+   },
+   {
+    "title": "[전남광주] 여수시 2027년 수산물 직거래 택배비 지원사업 신청자 모집 공고",
+    "deadline": "2026-12-07",
+    "dday": 2,
+    "org": "전남광주통합특별시",
+    "amount": "200만원",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127966",
+    "registered": "2026-11-23"
+   },
+   {
+    "title": "[충남] 공주시 2027년 농산물 유통시설 현대화 지원사업 공고",
+    "deadline": "2026-12-07",
+    "dday": 2,
+    "org": "충청남도",
+    "amount": "500백만원 이하",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128110",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "2026년 2차 해외 온라인 플랫폼 판로지원 사업 참여 소상공인 통합 공고",
+    "deadline": "2026-12-08",
+    "dday": 3,
+    "org": "중소벤처기업부",
+    "amount": null,
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128092",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "2026년 해외 온라인 플랫폼 판로지원 소상공인 2차 모집(통합공고)",
+    "deadline": "2026-12-08",
+    "dday": 3,
+    "org": "소상공인시장진흥공단(소진공)",
+    "amount": null,
+    "url": "https://www.sbiz24.kr/#/pbanc/864",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "[경기] 구리시 2026년 농산물유통사업 물류비 지원 신청 공고",
+    "deadline": "2026-12-08",
+    "dday": 3,
+    "org": "경기도",
+    "amount": null,
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128009",
+    "registered": "2026-11-23"
+   },
+   {
+    "title": "2027년 농촌창업 경진대회 참여자 모집 공고",
+    "deadline": "2026-12-10",
+    "dday": 5,
+    "org": "농림축산식품부",
+    "amount": null,
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127906",
+    "registered": "2026-11-16"
+   },
+   {
+    "title": "[전남광주] 2027년 농식품 제조ㆍ가공 통합 지원사업 대상자 모집 공고",
+    "deadline": "2026-12-10",
+    "dday": 5,
+    "org": "전남광주통합특별시",
+    "amount": "5천만원 이상",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128151",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "[경북] 2026년 중소기업ㆍ소상공인 포장재 지원사업 모집 공고(K-통합 마케팅 생태계 조성 사업)",
+    "deadline": "2026-12-11",
+    "dday": 6,
+    "org": "경상북도",
+    "amount": "기업당 최대 180만원",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128044",
+    "registered": "2026-11-23"
+   }
+  ],
+  "newPersonal": [
+   {
+    "title": "[전북] 군산시 2027년 청년 어촌정착지원 사업 지원대상자 모집 공고",
+    "deadline": "2026-12-07",
+    "dday": 2,
+    "org": "전북특별자치도",
+    "amount": "10만원",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128105",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "[부산] 남구 2027년 청년어촌정착지원 신청 수정 공고",
+    "deadline": "2026-12-08",
+    "dday": 3,
+    "org": "부산광역시",
+    "amount": "110만원",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128133",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "[경기] 김포시 2027년 청년어촌정착지원 사업 대상자 모집 공고",
+    "deadline": "2026-12-09",
+    "dday": 4,
+    "org": "경기도",
+    "amount": null,
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128128",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "[전남광주] 신안군 2027년 청년어촌정착 지원사업 대상자 모집 공고",
+    "deadline": "2026-12-09",
+    "dday": 4,
+    "org": "전남광주통합특별시",
+    "amount": "110만원",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128159",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "[경남] 거제시 2027년 청년어촌 정착지원사업 신청 공고",
+    "deadline": "2026-12-10",
+    "dday": 5,
+    "org": "경상남도",
+    "amount": null,
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128173",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "[강원] 삼척시 2027년 청년어촌정착지원 사업 대상자 모집 공고",
+    "deadline": "2026-12-14",
+    "dday": 9,
+    "org": "강원특별자치도",
+    "amount": "110만원",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128125",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "[부산] 강서구 2027년 청년어촌정착지원 신청 공고",
+    "deadline": "2026-12-14",
+    "dday": 9,
+    "org": "부산광역시",
+    "amount": "110만원",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128135",
+    "registered": "2026-11-30"
+   },
+   {
+    "title": "[전남광주] 순천시 2027년 청년어촌정착지원사업 신청자 모집 공고",
+    "deadline": "2026-12-15",
+    "dday": 10,
+    "org": "전남광주통합특별시",
+    "amount": "110만원",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128095",
+    "registered": "2026-11-30"
+   }
+  ],
+  "newRegisteredOn": "2026-11-30"
+ },
+ "naverRanking": {
+  "today": [
+   {
+    "press": "YTN",
+    "rank": 1,
+    "title": "���� ķ���弭 SUV�� ��� 3�� ����...1�� �����2�� �λ�",
+    "url": "https://n.news.naver.com/article/052/0002442582"
+   },
+   {
+    "press": "YTN",
+    "rank": 2,
+    "title": "'���־� �İ輳' ���� �� ���� ������...\"���� �ִ��� ��Ȳ �Ƴ�\"",
+    "url": "https://n.news.naver.com/article/052/0002442585"
+   },
+   {
+    "press": "YTN",
+    "rank": 3,
+    "title": "\"�𸥴� ����� �ȳ���\" 260ȸ...'���� ����' ��� ��",
+    "url": "https://n.news.naver.com/article/052/0002442580"
+   },
+   {
+    "press": "YTN",
+    "rank": 4,
+    "title": "'����ȣ' ���� ����...\"�λ� ����, �����ؾ�\" vs \"������ ��ġ����\"",
+    "url": "https://n.news.naver.com/article/052/0002442579"
+   },
+   {
+    "press": "YTN",
+    "rank": 5,
+    "title": "'��' �ϸ鼭 ȭ��...���� �������� ȭ��� 2�� ����",
+    "url": "https://n.news.naver.com/article/052/0002442573"
+   },
+   {
+    "press": "KBS",
+    "rank": 1,
+    "title": "��ȸ�� �׸��ΰ� �; �ߴ��� AI�� ������ �����̿��䡱����������? [�����ѹ�]",
+    "url": "https://n.news.naver.com/article/056/0012307492"
+   },
+   {
+    "press": "KBS",
+    "rank": 2,
+    "title": "��3�� ������ �� �Դٰ��������� ���� �ܼӿ��� 600�� �� ����",
+    "url": "https://n.news.naver.com/article/056/0012307480"
+   },
+   {
+    "press": "KBS",
+    "rank": 3,
+    "title": "���ѱ��� �̷� �� �˾Ҵµ����������� ������, ���ı���? [�����ѹ�]",
+    "url": "https://n.news.naver.com/article/056/0012307459"
+   },
+   {
+    "press": "KBS",
+    "rank": 4,
+    "title": "�� ����� �������� ������ �ؿ켱���� ���� ���Ϳ��� �õ����ɰ��� ������",
+    "url": "https://n.news.naver.com/article/056/0012307504"
+   },
+   {
+    "press": "KBS",
+    "rank": 5,
+    "title": "���������Ǵ� �з� ������ ����ȣ �ĺ���, �߼�û�� ���ߴ���",
+    "url": "https://n.news.naver.com/article/056/0012307502"
+   },
+   {
+    "press": "MBC",
+    "rank": 1,
+    "title": "�泲 ������ ķ���忡�� SUV�� ��̵� ���̹޾ơ�1�� ���",
+    "url": "https://n.news.naver.com/article/214/0001540206"
+   },
+   {
+    "press": "MBC",
+    "rank": 2,
+    "title": "�Ϲ̼� �ڷγ�19 ���� ���̷��� �丮���� Ȯ�ꡥ\"������ ����\"",
+    "url": "https://n.news.naver.com/article/214/0001540174"
+   },
+   {
+    "press": "MBC",
+    "rank": 3,
+    "title": "�����ڷ� ������, '�ѱ��� ��������'�� \"�Ϻ� �索ȯ�� ���޺δ� ���\"",
+    "url": "https://n.news.naver.com/article/214/0001540176"
+   },
+   {
+    "press": "MBC",
+    "rank": 4,
+    "title": "õ�չ������� ������ '�ܿ� �帶'�����ϱ��� �������� �ִ� 100mm",
+    "url": "https://n.news.naver.com/article/214/0001540221"
+   },
+   {
+    "press": "MBC",
+    "rank": 5,
+    "title": "ȣ����� �̱� ������ �߶���\"����\"��\"���λ��\" ������",
+    "url": "https://n.news.naver.com/article/214/0001540218"
+   },
+   {
+    "press": "JTBC",
+    "rank": 1,
+    "title": "Ʈ���� �Կ��� �� ���� �ѱ����̹��� \"300% ����\" �й�",
+    "url": "https://n.news.naver.com/article/437/0000524122"
+   },
+   {
+    "press": "JTBC",
+    "rank": 2,
+    "title": "'�� �´ٴ���' �� ����12�� ����� �ܿ� ȣ��, ��",
+    "url": "https://n.news.naver.com/article/437/0000524121"
+   },
+   {
+    "press": "JTBC",
+    "rank": 3,
+    "title": "\"����� ����\" ������ ����!����ġ�� �� \"�� �����\" ��ħ",
+    "url": "https://n.news.naver.com/article/437/0000524132"
+   },
+   {
+    "press": "JTBC",
+    "rank": 4,
+    "title": "���� Ȳ \"���� ���� ����\"���߱� ȣ�ڼ��� �ٸ��� Ȳ�� ���� ������ ���� ���� ���ɼ�",
+    "url": "https://n.news.naver.com/article/437/0000524114"
+   },
+   {
+    "press": "JTBC",
+    "rank": 5,
+    "title": "��ȥ ����� ���� ���ء����ֿ����� ������� ����",
+    "url": "https://n.news.naver.com/article/437/0000524126"
+   },
+   {
+    "press": "SBS",
+    "rank": 1,
+    "title": "\"�� ���ų��̡��Ӹ�ī�� ���� ī�޶�\" �����ۿ� '��Ĭ'",
+    "url": "https://n.news.naver.com/article/055/0001408277"
+   },
+   {
+    "press": "SBS",
+    "rank": 2,
+    "title": "\"�̰�����, ������ ����\"�������� ������ ����ȣ �߾�",
+    "url": "https://n.news.naver.com/article/055/0001408337"
+   },
+   {
+    "press": "SBS",
+    "rank": 3,
+    "title": "�ҳ� �ٵ� �� ä ������ȥ�� �ͳ� �������� ������",
+    "url": "https://n.news.naver.com/article/055/0001408342"
+   },
+   {
+    "press": "SBS",
+    "rank": 4,
+    "title": "���� �̷��� �ܿ� ���������ϱ��� 120mm �� ������",
+    "url": "https://n.news.naver.com/article/055/0001408335"
+   },
+   {
+    "press": "SBS",
+    "rank": 5,
+    "title": "ķ���� ��ģ SUV�� 6�� ������\"�ٴڿ� �ɾ� �� �ô�\"",
+    "url": "https://n.news.naver.com/article/055/0001408341"
+   }
+  ],
+  "yesterday": [
+   {
+    "press": "KBS",
+    "rank": 1,
+    "title": "��ù° ������ ���� 1õ�� ���������ʿ����� ���� ���� [�ս� �Ӵ�]",
+    "url": "https://n.news.naver.com/article/056/0012306721"
+   },
+   {
+    "press": "KBS",
+    "rank": 2,
+    "title": "����Ȳ, �߱� ������ ������� ���ǡ� �ξ��ٰ� ����",
+    "url": "https://n.news.naver.com/article/056/0012306855"
+   },
+   {
+    "press": "KBS",
+    "rank": 3,
+    "title": "���� ���б� ��Ⳮ�� ������ �Ż� ������35�� �����",
+    "url": "https://n.news.naver.com/article/056/0012307134"
+   },
+   {
+    "press": "KBS",
+    "rank": 4,
+    "title": "200kg �����̸� ���١�10����� ��å�� �峭�� ������ ���� [�ս� SNS]",
+    "url": "https://n.news.naver.com/article/056/0012306730"
+   },
+   {
+    "press": "KBS",
+    "rank": 5,
+    "title": "����� ���� �����Ϸ� ��翡 ���α⡱���� ������ 2�� ¡�� 23��",
+    "url": "https://n.news.naver.com/article/056/0012307074"
+   },
+   {
+    "press": "JTBC",
+    "rank": 1,
+    "title": "����ɱ��� �����ٰ� ��ǳ���̷��� 'Ư��' �ź��߳�",
+    "url": "https://n.news.naver.com/article/437/0000523864"
+   },
+   {
+    "press": "JTBC",
+    "rank": 2,
+    "title": "ž�� �븶�� �ǿ��� �Ѽ��� \"���� ��ȸ�ϴ� ��\"���ڴʰ� �о���� �ɰ�",
+    "url": "https://n.news.naver.com/article/437/0000523817"
+   },
+   {
+    "press": "JTBC",
+    "rank": 3,
+    "title": "���ù� 40�� �Ѱ� ���Ѻôٴ� ��ȣ�ߡ�\"������ ������ ����\"",
+    "url": "https://n.news.naver.com/article/437/0000523959"
+   },
+   {
+    "press": "JTBC",
+    "rank": 4,
+    "title": "�輼��, ���� Ǯ�����ڸ��� ��Ʃ�� ���桦\"��� �� ������ ��ٷ��޶�\"",
+    "url": "https://n.news.naver.com/article/437/0000523950"
+   },
+   {
+    "press": "JTBC",
+    "rank": 5,
+    "title": "'��� ���α�' ������������� ������ 30���23�⡦�����������뵵 ����",
+    "url": "https://n.news.naver.com/article/437/0000523995"
+   },
+   {
+    "press": "SBS",
+    "rank": 1,
+    "title": "5õ�� ��¥���� 260�� �������߰����Ϳ� �ö�� '����� �Ź�' ��ü",
+    "url": "https://n.news.naver.com/article/055/0001408106"
+   },
+   {
+    "press": "SBS",
+    "rank": 2,
+    "title": "\"���� �� ���ϴ�!\" ����ǳ��'�ƽþȰ���' ������",
+    "url": "https://n.news.naver.com/article/055/0001407918"
+   },
+   {
+    "press": "SBS",
+    "rank": 3,
+    "title": "\"���� ���� �ɰԿ�\"����� ���� ���� ���� �밨�� ����",
+    "url": "https://n.news.naver.com/article/055/0001408000"
+   },
+   {
+    "press": "SBS",
+    "rank": 4,
+    "title": "�ֻ�׿� '����' ���� ����?��\"�ǻ絵 ����\" ���",
+    "url": "https://n.news.naver.com/article/055/0001407988"
+   },
+   {
+    "press": "SBS",
+    "rank": 5,
+    "title": "������ ���б� ������ �����ڴ� 35�� ����С�����, �Ż����",
+    "url": "https://n.news.naver.com/article/055/0001408166"
+   },
+   {
+    "press": "MBC",
+    "rank": 1,
+    "title": "���� Ȳ \"�ٸ��� Ȳ�� ���� �ʱ��� �����补����� ���� �Ƴ�\"",
+    "url": "https://n.news.naver.com/article/214/0001539906"
+   },
+   {
+    "press": "MBC",
+    "rank": 2,
+    "title": "ĳ���� ��� ���� \"��� ����XX ����\" ź���� ����",
+    "url": "https://n.news.naver.com/article/214/0001539835"
+   },
+   {
+    "press": "MBC",
+    "rank": 3,
+    "title": "6���� ���� Ǯ���� �輼�ǡ����� ���� '��Ʃ�� ����'",
+    "url": "https://n.news.naver.com/article/214/0001539936"
+   },
+   {
+    "press": "MBC",
+    "rank": 4,
+    "title": "[�ܵ�] �ƽþȰ��� ����Ư�� '����' �ǰ����ø��� 3�� ������ ����",
+    "url": "https://n.news.naver.com/article/214/0001539877"
+   },
+   {
+    "press": "MBC",
+    "rank": 5,
+    "title": "���� �߱� \"����� �з� ��Ź���ǿ��� ��� ����\" ����ȣ ����",
+    "url": "https://n.news.naver.com/article/214/0001540011"
+   },
+   {
+    "press": "YTN",
+    "rank": 1,
+    "title": "\"������ ������\" YTN����Ÿ�� ��ݴ� ȭ��...'����� �ڹ���' ö�ŵ� [��Ŀ����Ʈ]",
+    "url": "https://n.news.naver.com/article/052/0002442037"
+   },
+   {
+    "press": "YTN",
+    "rank": 2,
+    "title": "��ũ���̳�, �� ������ ��� 900�� �º�...��, �����忡 ���� ���",
+    "url": "https://n.news.naver.com/article/052/0002442011"
+   },
+   {
+    "press": "YTN",
+    "rank": 3,
+    "title": "'��� ���α� ����' ������, 2�ɼ� ¡�� 23������ ����",
+    "url": "https://n.news.naver.com/article/052/0002442233"
+   },
+   {
+    "press": "YTN",
+    "rank": 4,
+    "title": "[�Ӻ�] �ָ������� ������ �ְ� 120mm �ܿ� ȣ��",
+    "url": "https://n.news.naver.com/article/052/0002442043"
+   },
+   {
+    "press": "YTN",
+    "rank": 5,
+    "title": "���� '��� ���α� ħ��' ������ 2�� ����...1���� ¡�� 30��",
+    "url": "https://n.news.naver.com/article/052/0002441986"
+   }
+  ]
+ }
+}
