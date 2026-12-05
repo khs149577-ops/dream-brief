@@ -21,9 +21,21 @@ PERSONAL = re.compile(r"어촌\s*정착|귀농|귀어|영화제|축제|관광객
 
 
 def get(url):
-    req = urllib.request.Request(url, headers=UA)
+    # 네이버는 접속 위치에 따라 EUC-KR로 응답하므로 응답의 문자 집합을 따라 디코딩한다.
+    req = urllib.request.Request(url, headers={**UA, "Accept-Language": "ko-KR,ko;q=0.9"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read().decode("utf-8", errors="replace")
+        raw, charset = r.read(), r.headers.get_content_charset()
+    if not charset:
+        m = re.search(rb'<meta[^>]+charset=["\']?([\w-]+)', raw[:4000], re.I)
+        charset = m.group(1).decode() if m else None
+    for enc in [charset, "utf-8", "cp949"]:
+        if not enc:
+            continue
+        try:
+            return raw.decode("cp949" if enc.lower() in ("euc-kr", "ks_c_5601-1987") else enc)
+        except (UnicodeDecodeError, LookupError):
+            continue
+    return raw.decode("utf-8", errors="replace")
 
 
 def parse_ics(text):
