@@ -113,6 +113,71 @@ def ilgin(day):
     return {"ko": gan[n % 10] + ji[n % 12], "hanja": gan_h[n % 10] + ji_h[n % 12], "branch": ji[n % 12]}
 
 
+# 최신 정책자금 뉴스: 정책자금 매칭 보드(briefing/lib.php)와 같은 방식. 구글 뉴스 RSS(키 불필요)에서 최근 2일 기사 제목을 모은다.
+NEWS_QUERIES = ["정책자금", "신용보증기금 보증", "기술보증기금", "중진공 정책자금", "소상공인 지원사업",
+                "소상공인시장진흥공단", "중소벤처기업부 지원사업", "창업지원사업 공고"]
+NEWS_PICK = {
+    "자금·대출": ["정책자금", "융자", "대출", "보증", "금융지원", "금융 지원", "이차보전", "이자", "금리", "저리", "경영안정자금",
+               "운전자금", "시설자금", "긴급자금", "자금 지원", "자금지원", "유동성"],
+    "무상지원": ["지원금", "보조금", "무상", "바우처", "사업화", "출연", "창업패키지", "지원사업", "구축지원", "장려금", "사업비"],
+}
+NEWS_SKIP = re.compile(r"포럼|세미나|표창|장관상|수상|이사장|내정|후보|면담|취임|사기|횡령|검거|구속|전기요금|부고|인사\]")
+NEWS_ACT = re.compile(r"확대|공급|신설|출시|신청|접수|모집|공고|개시|시행|협약|지원|억")
+COLUMN = re.compile(r"^\[[^\]]*의 [^\]]*\]|칼럼|기고|사설|오피니언")  # 개인 칼럼·사설은 고객용에 맞지 않는다
+BIZ = re.compile(r"소상공인|중소|中企|창업|벤처|자영업|사업자|정책자금|지원사업")  # 보충용 일반 기사는 사업자 관련만
+FOREIGN = re.compile(r"\.vn\b|laodong|vnexpress|haber|vietnam|tuoitre|baomoi", re.I)  # 해외 매체
+
+
+def news_type(title):
+    for t, kws in NEWS_PICK.items():
+        if any(k in title for k in kws):
+            return t
+    return None
+
+
+def fund_news(today, limit=10):
+    import xml.etree.ElementTree as ET
+    from email.utils import parsedate_to_datetime
+    from urllib.parse import quote, urlparse
+    cut, seen, rows, errs = today - timedelta(days=1), set(), [], 0
+    for q in NEWS_QUERIES:
+        try:
+            root = ET.fromstring(get("https://news.google.com/rss/search?q=" + quote(q + " when:2d") + "&hl=ko&gl=KR&ceid=KR:ko"))
+        except Exception:
+            errs += 1
+            continue
+        for it in root.iter("item"):
+            title = (it.findtext("title") or "").strip()
+            src = (it.findtext("source") or "").strip()
+            if src and title.endswith(" - " + src):
+                title = title[: -len(src) - 3].strip()
+            if src.startswith("http"):
+                src = urlparse(src).netloc.removeprefix("www.")
+            key = re.sub(r"\s+", "", title)[:30]
+            if not title or key in seen or FOREIGN.search(src) or COLUMN.search(title) or NEWS_SKIP.search(title):
+                continue
+            seen.add(key)
+            try:
+                ts = parsedate_to_datetime(it.findtext("pubDate")).astimezone(KST)
+            except Exception:
+                continue
+            if ts.date() < cut:
+                continue
+            t = news_type(title)
+            if not t and not BIZ.search(title):
+                continue
+            rows.append({"title": title, "url": it.findtext("link"), "source": src, "time": ts.strftime("%m/%d %H:%M"),
+                         "type": t or "정책", "_score": (2 if NEWS_ACT.search(title) else 1) if t else 0, "_ts": ts.isoformat()})
+    if not rows and errs:
+        raise RuntimeError("뉴스 수집 실패")
+    # 자금·대출·무상지원 기사를 먼저(바로 활용할 소식이 위), 같은 점수는 최신순. 모자라면 일반 정책 기사로 채운다.
+    rows.sort(key=lambda r: (r["_score"], r["_ts"]), reverse=True)
+    items = rows[:limit]
+    for r in items:
+        r.pop("_score"), r.pop("_ts")
+    return {"collected": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "found": len(rows), "items": items}
+
+
 def day_off(day):
     # 주말·공휴일(data/holidays.json)·임시공휴일(data/holidays-extra.txt)이면 그 이름을, 영업일이면 None을 돌려준다.
     if day.weekday() >= 5:
@@ -147,6 +212,11 @@ def main():
     except Exception as e:
         data["grants"] = None
         data["errors"].append(f"grants: {e}")
+    try:
+        data["fundNews"] = fund_news(today)
+    except Exception as e:
+        data["fundNews"] = None
+        data["errors"].append(f"fundNews: {e}")
     data["naverRanking"] = {}
     for label, d in (("today", today), ("yesterday", today - timedelta(days=1))):
         try:

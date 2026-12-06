@@ -91,6 +91,17 @@
   .news .t::after{content:" ›";color:var(--blue)}
   .news .d{font-size:13.5px;color:var(--sub);margin-top:3px}
   .news .s{font-size:11.5px;color:#8A94A3;margin-top:4px}
+  /* 최신 정책자금 뉴스 목록(원자료 fundNews, 최근 2일) */
+  .fnews{margin-top:14px;border:1px solid #F1DDB0;background:#FFFBF0;border-radius:12px;overflow:hidden}
+  .fnews .fh{padding:10px 12px;font-size:13.5px;font-weight:800;color:#8A5A00}
+  .fnews .fh small{font-weight:500;color:#9A7B3F;margin-left:4px}
+  .fnews ul{list-style:none}
+  .fnews li{border-top:1px solid #F3E4C2}
+  .fnews a{display:flex;gap:8px;align-items:flex-start;padding:9px 12px}
+  .fnews .ty{flex:0 0 auto;font-size:11px;font-weight:700;padding:2px 6px;border-radius:6px;background:#E6EEFB;color:#2F6FD1;margin-top:2px}
+  .fnews .ty.g{background:#E3F5F2;color:#0E9F8E} .fnews .ty.p{background:#EEF0F3;color:#5B6676}
+  .fnews .ft{font-size:14px;font-weight:600;line-height:1.45}
+  .fnews .fs{font-size:11.5px;color:#8A94A3;margin-top:2px}
   .tag{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:1px 6px;margin-right:5px;vertical-align:1px}
   .tag.fund{background:#E8F0FC;color:var(--fund)} .tag.loan{background:#F1EAFB;color:var(--loan)} .tag.grant{background:#E3F6F3;color:var(--grant)}
   .tag.new{background:#FFF1D6;color:#B86E00} .tag.hot{background:#FDE7E7;color:var(--red)}
@@ -230,6 +241,16 @@
         <div class="d">올해보다 10.7% 늘어 처음으로 18조원대가 됐습니다. 소상공인 지원이 크게 늘었습니다.</div>
         <div class="s">파이낸셜뉴스</div></a></li>
     </ul>
+    <!-- 최신 정책자금 뉴스: data JSON의 fundNews.items를 순서대로 모두 넣는다. type이 자금·대출은 ty, 무상지원은 ty g, 정책은 ty p -->
+    <div class="fnews">
+      <div class="fh">📰 최신 정책자금 뉴스 4건<small>최근 2일 · 12/06 07:07 수집</small></div>
+      <ul>
+        <li><a href="https://news.google.com/" target="_blank" rel="noopener"><span class="ty">자금·대출</span><div><div class="ft">NH농협금융, 소상공인 보증부 대출 2조3725억 공급</div><div class="fs">뉴시스 · 12/06 08:32</div></div></a></li>
+        <li><a href="https://news.google.com/" target="_blank" rel="noopener"><span class="ty">자금·대출</span><div><div class="ft">우리은행, 임차 소상공인에 430억원 운영자금 지원</div><div class="fs">비즈월드 · 12/05 00:28</div></div></a></li>
+        <li><a href="https://news.google.com/" target="_blank" rel="noopener"><span class="ty g">무상지원</span><div><div class="ft">(예시) 창업 사업화 지원금 공고 소식</div><div class="fs">매체명 · 12/05 10:00</div></div></a></li>
+        <li><a href="https://news.google.com/" target="_blank" rel="noopener"><span class="ty p">정책</span><div><div class="ft">창업진흥원, 찾는 정책서 다가가는 지원으로…AI가 기업 먼저 찾는다</div><div class="fs">동행일보 · 12/06 08:35</div></div></a></li>
+      </ul>
+    </div>
   </section>
 
   <!-- 2. 추천 뉴스 -->
