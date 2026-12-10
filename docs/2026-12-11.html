@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<!-- 일반 사업자에게 공통으로 보내는 정보성 아침 브리핑(스마트폰용) -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>사업자 아침 브리핑 · 2026년 12월 11일(금)</title>
+<meta name="description" content="정책자금·지원사업 공고·관심 뉴스·증시·경제·띠별 운세를 한 장에 담은 사업자 아침 브리핑">
+<meta name="theme-color" content="#1E3A5F">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --bg:#F4F6F9; --card:#fff; --ink:#1A2433; --sub:#5B6676; --line:#E6EAF0;
+    --navy:#1E3A5F; --blue:#2F6FD1; --teal:#0E9F8E; --amber:#E08A00; --red:#D93B3B; --down:#2F6FD1;
+    --fund:#2F6FD1; --loan:#7C4DCC; --grant:#0E9F8E;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:58px}
+  body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);
+       font-size:15px;line-height:1.55;-webkit-text-size-adjust:100%;word-break:keep-all}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:480px;margin:0 auto;padding-bottom:28px}
+
+  /* 머리 */
+  .hero{position:relative;overflow:hidden;color:#fff;padding:22px 20px 20px;min-height:520px;display:flex;flex-direction:column;background:#060E1C}
+  /* 명화 바탕: 그림과 움직임을 한 SVG에 담아(art/scenes/*.svg) 화면 크기가 달라도 빛의 위치가 맞는다 */
+  .hero .art{position:absolute;inset:0;width:100%;height:100%;transform-origin:50% 25%;animation:zoom 24s ease-in-out infinite alternate}
+  .hero .mask{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(6,14,28,.55) 0,rgba(6,14,28,0) 90px),linear-gradient(to bottom,rgba(6,14,28,0) 38%,rgba(6,14,28,.72) 58%,rgba(6,14,28,.92) 78%)}
+  .hero>div:not(.mask){position:relative}
+  .hero .spacer{flex:1;min-height:230px}
+  .art .pulse{animation:pulse 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  .art .soft{animation-name:soft}
+  .art .tw{animation:tw 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  .art .glint{animation:glint 2.6s ease-in-out infinite;opacity:0}
+  .art .flick{animation:flick 3.2s linear infinite}
+  .art .fall{animation:fall 2.8s ease-in infinite;opacity:0}
+  .art .snow{animation:snow 7s linear infinite;opacity:0}
+  .art .rise{animation:rise 6s linear infinite;opacity:0}
+  .art .spray{animation:spray 3.4s ease-out infinite;opacity:0}
+  .art .meteor{animation:meteor 9s ease-in infinite;opacity:0}
+  .art .drift{animation:drift 16s linear infinite}
+  .art .sweep{animation:sweep 7s ease-in-out infinite alternate;transform-box:view-box;transform-origin:812px 200px}
+  @keyframes zoom{from{transform:scale(1)}to{transform:scale(1.06)}}
+  @keyframes pulse{0%,100%{opacity:.3;transform:scale(.9)}50%{opacity:.8;transform:scale(1.12)}}
+  @keyframes soft{0%,100%{opacity:.15;transform:scale(.85)}50%{opacity:.55;transform:scale(1.1)}}
+  @keyframes tw{0%,100%{opacity:.15;transform:scale(.55)}50%{opacity:1;transform:scale(1.15)}}
+  @keyframes glint{0%,100%{opacity:0}50%{opacity:.7}}
+  @keyframes flick{0%{opacity:.55}18%{opacity:.95}30%{opacity:.6}52%{opacity:1}70%{opacity:.7}86%{opacity:.9}100%{opacity:.55}}
+  @keyframes fall{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(-34px,72px);opacity:0}}
+  @keyframes snow{0%{transform:translate(0,0);opacity:0}10%{opacity:.9}100%{transform:translate(-40px,420px);opacity:0}}
+  @keyframes rise{0%{transform:translate(0,0);opacity:0}20%{opacity:.9}100%{transform:translate(6px,-95px);opacity:0}}
+  @keyframes spray{0%{transform:translate(0,0);opacity:0}20%{opacity:.95}100%{transform:translate(46px,30px);opacity:0}}
+  @keyframes meteor{0%{transform:translate(0,0);opacity:0}2%{opacity:1}13%{transform:translate(-360px,240px);opacity:0}100%{transform:translate(-360px,240px);opacity:0}}
+  @keyframes drift{0%{transform:translate(0,0);opacity:0}8%{opacity:.9}85%{opacity:.9}100%{transform:translate(-700px,-120px);opacity:0}}
+  @keyframes sweep{from{transform:rotate(-6deg)}to{transform:rotate(9deg)}}
+  @media (prefers-reduced-motion:reduce){.hero .art,.art *{animation:none!important}}
+  .hero .pub{font-size:12px;letter-spacing:.08em;opacity:.8;font-weight:600}
+  .hero .date{font-size:13px;opacity:.85;margin-top:4px}
+  .hero .quote{position:relative;margin:16px 0 4px;padding-left:16px;border-left:3px solid #FFD86B}
+  .hero .quote::before{content:"\201C";position:absolute;right:0;top:-26px;font-size:72px;line-height:1;color:rgba(255,255,255,.14);font-family:Georgia,serif}
+  .hero h1{font-size:22px;font-weight:800;line-height:1.45;letter-spacing:-.03em;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+  .hero .who{font-size:13px;opacity:.8;margin-top:6px}
+  .hero .who::before{content:"— "}
+  .hero .one{margin-top:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:11px 13px;font-size:14px;line-height:1.5}
+  .hero .one b{color:#FFD86B}
+
+  /* 바로가기 */
+  .nav{position:sticky;top:0;z-index:5;background:rgba(244,246,249,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
+       display:flex;gap:6px;overflow-x:auto;padding:9px 12px;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{flex:0 0 auto;font-size:13px;font-weight:600;color:var(--sub);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 11px}
+
+  section{margin:14px 12px 0;background:var(--card);border-radius:16px;padding:18px 16px;box-shadow:0 1px 2px rgba(20,30,50,.04)}
+  .sh{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+  .sh h2{font-size:17px;font-weight:800;letter-spacing:-.02em}
+  .sh .meta{font-size:12px;color:var(--sub)}
+  .note{font-size:12px;color:var(--sub);margin-top:10px;line-height:1.5}
+
+  /* 정책자금 현황 */
+  .status{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+  .st{border:1px solid var(--line);border-radius:12px;padding:10px 11px}
+  .st .org{font-size:12px;font-weight:700;color:var(--sub)}
+  .st .val{font-size:15px;font-weight:800;margin-top:3px}
+  .st .val.wait{color:var(--amber)} .st .val.open{color:var(--teal)}
+  .st .txt{font-size:12px;color:var(--sub);margin-top:2px;line-height:1.4}
+
+  .news{list-style:none}
+  .news li{border-top:1px solid var(--line);padding:12px 0}
+  .news li:first-child{border-top:0;padding-top:2px}
+  .news .t{font-weight:700;font-size:15px;line-height:1.45}
+  .news .t::after{content:" ›";color:var(--blue)}
+  .news .d{font-size:13.5px;color:var(--sub);margin-top:3px}
+  .news .s{font-size:11.5px;color:#8A94A3;margin-top:4px}
+  /* 최신 정책자금 뉴스 목록(원자료 fundNews, 전 영업일부터) */
+  .fnews{margin-top:14px;border:1px solid #F1DDB0;background:#FFFBF0;border-radius:12px;overflow:hidden}
+  .fnews .fh{padding:10px 12px;font-size:13.5px;font-weight:800;color:#8A5A00}
+  .fnews .fh small{font-weight:500;color:#9A7B3F;margin-left:4px}
+  .fnews ul{list-style:none}
+  .fnews li{border-top:1px solid #F3E4C2}
+  .fnews a{display:flex;gap:8px;align-items:flex-start;padding:9px 12px}
+  .fnews .ty{flex:0 0 auto;font-size:11px;font-weight:700;padding:2px 6px;border-radius:6px;background:#E6EEFB;color:#2F6FD1;margin-top:2px}
+  .fnews .ty.g{background:#E3F5F2;color:#0E9F8E} .fnews .ty.p{background:#EEF0F3;color:#5B6676}
+  .fnews .ft{font-size:14px;font-weight:600;line-height:1.45}
+  .fnews .fs{font-size:11.5px;color:#8A94A3;margin-top:2px}
+  .tag{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:1px 6px;margin-right:5px;vertical-align:1px}
+  .tag.fund{background:#E8F0FC;color:var(--fund)} .tag.loan{background:#F1EAFB;color:var(--loan)} .tag.grant{background:#E3F6F3;color:var(--grant)}
+  .tag.new{background:#FFF1D6;color:#B86E00} .tag.hot{background:#FDE7E7;color:var(--red)}
+
+  /* 추천 뉴스 탭(스크립트 없이 동작) */
+  .tabs input{display:none}
+  .tabbar{display:flex;background:#EEF1F5;border-radius:10px;padding:3px;margin-bottom:10px}
+  .tabbar label{flex:1;text-align:center;font-size:14px;font-weight:700;color:var(--sub);padding:8px 0;border-radius:8px;cursor:pointer}
+  .panel{display:none}
+  #t1:checked~.tabbar label[for=t1]{background:#fff;color:var(--fund);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+  #t2:checked~.tabbar label[for=t2]{background:#fff;color:var(--loan);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+  #t3:checked~.tabbar label[for=t3]{background:#fff;color:var(--grant);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+  #t1:checked~.p1,#t2:checked~.p2,#t3:checked~.p3{display:block}
+
+  /* 공고 */
+  .gsub{font-size:14px;font-weight:800;margin:4px 0 8px;display:flex;align-items:center;gap:6px}
+  .gsub .cnt{font-size:12px;font-weight:700;color:#fff;background:var(--navy);border-radius:999px;padding:1px 8px}
+  .grant{display:flex;gap:11px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-bottom:8px}
+  .dday{flex:0 0 52px;text-align:center;border-radius:10px;padding:6px 0;background:#F2F4F8}
+  .dday b{display:block;font-size:15px;font-weight:800;color:var(--navy)}
+  .dday span{font-size:11px;color:var(--sub)}
+  .dday.soon{background:#FDECEC} .dday.soon b{color:var(--red)}
+  .grant .gt{font-weight:700;font-size:14.5px;line-height:1.4}
+  .grant .gd{font-size:12.5px;color:var(--sub);margin-top:2px}
+  .amt{display:inline-block;margin-top:5px;background:#FFF1DC;color:#C24E00;border-radius:8px;padding:2px 9px;font-size:16.5px;font-weight:800;letter-spacing:-.02em}
+  .amt small{font-size:12px;font-weight:700;margin-right:3px;opacity:.85}
+  .amt.none{background:#F2F4F8;color:#8A94A3;font-size:12.5px;font-weight:600}
+  .gap{height:10px}
+
+  /* 관심 뉴스 10 */
+  .rank{list-style:none;counter-reset:r}
+  .rank li{display:flex;gap:11px;padding:9px 0;border-top:1px solid var(--line);align-items:flex-start}
+  .rank li:first-child{border-top:0}
+  .rank .n{flex:0 0 24px;height:24px;border-radius:7px;background:#EEF1F5;color:var(--navy);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+  .rank li:nth-child(-n+3) .n{background:var(--navy);color:#fff}
+  .rank .rt{font-weight:600;font-size:14.5px;line-height:1.45}
+  .rank .rs{font-size:11.5px;color:#8A94A3;margin-top:2px}
+
+  /* 증시 */
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:12px}
+  .tile{border-radius:12px;padding:9px 8px;background:#F7F8FA}
+  .tile .k{font-size:11.5px;color:var(--sub);font-weight:600}
+  .tile .v{font-size:15px;font-weight:800;margin-top:2px;letter-spacing:-.02em}
+  .tile .c{font-size:12px;font-weight:700;margin-top:1px}
+  .tile.up .c{color:var(--red)} .tile.down .c{color:var(--down)}
+  .tile.down{background:#EEF4FD} .tile.up{background:#FDF0F0}
+  .mkline{font-size:12px;color:var(--sub);margin:-4px 0 10px}
+
+  /* 띠별 운세 */
+  .ilgin{display:flex;align-items:center;gap:12px;background:#F7F8FA;border-radius:12px;padding:11px 12px;margin-bottom:12px}
+  .ilgin .pz{font-size:22px;font-weight:800;color:#fff;background:#2F6FD1;border-radius:10px;padding:5px 9px;letter-spacing:.05em}
+  .ilgin .it{font-size:13px;color:var(--sub);line-height:1.45}
+  .ilgin .it b{color:var(--ink)}
+  .zodiac{display:grid;grid-template-columns:1fr;gap:8px}
+  .zd{display:flex;gap:11px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;align-items:flex-start}
+  .zd .em{font-size:26px;line-height:1;flex:0 0 32px;text-align:center;padding-top:2px}
+  .zd .zh{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .zd .zn{font-weight:800;font-size:15px}
+  .zd .zy{font-size:11.5px;color:#8A94A3}
+  .zd .star{margin-left:auto;font-size:12px;color:#F2A900;letter-spacing:1px}
+  .zd .zt{font-size:13.5px;color:#3A4555;margin-top:3px;line-height:1.5}
+  .zd.good{border-color:#BFE6DF;background:#F5FCFA}
+  .zd.care{border-color:#F3D9B5;background:#FFFAF2}
+
+  footer{margin:18px 16px 0;font-size:12px;color:#8A94A3;line-height:1.6;text-align:center}
+  footer b{color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <!-- 명화 바탕: 이 svg.art 자리에 그날 art/scenes/{painting.file}.svg 내용을 그대로 넣는다 -->
+    <svg class="art" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs>
+    <radialGradient id="s5g"><stop offset="0" stop-color="#FFF3C4" stop-opacity="1"/><stop offset="1" stop-color="#FFD86B" stop-opacity="0"/></radialGradient>
+    <linearGradient id="s5t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF3C4"/><stop offset="1" stop-color="#FFD86B" stop-opacity="0"/></linearGradient>
+    <g id="s5s"><ellipse rx="24" ry="2" fill="#FFF3C4"/><ellipse rx="2" ry="24" fill="#FFF3C4"/><circle r="16" fill="url(#s5g)"/></g>
+  </defs>
+  <image href="bg/05-shooting-star.webp" width="1024" height="1536"/>
+  <use class="tw" href="#s5s" x="127" y="72"/>
+  <use class="tw" href="#s5s" x="852" y="75" style="animation-delay:-1.2s;animation-duration:4s"/>
+  <use class="tw" href="#s5s" x="300" y="140" style="animation-delay:-.7s;animation-duration:2.6s"/>
+  <use class="tw" href="#s5s" x="518" y="35" style="animation-delay:-2s"/>
+  <use class="tw" href="#s5s" x="960" y="182" style="animation-delay:-1.6s;animation-duration:3.6s"/>
+  <use class="tw" href="#s5s" x="405" y="307" style="animation-delay:-.3s;animation-duration:2.8s"/>
+  <use class="tw" href="#s5s" x="115" y="280" style="animation-delay:-2.4s;animation-duration:3.4s"/>
+  <g class="meteor"><g transform="translate(860,8) rotate(-33.7)"><rect x="0" y="-3" width="170" height="6" rx="3" fill="url(#s5t)"/><circle r="9" fill="url(#s5g)"/></g></g>
+  <g class="meteor" style="animation-delay:-4.5s"><g transform="translate(1010,110) rotate(-33.7)"><rect x="0" y="-2.5" width="130" height="5" rx="2.5" fill="url(#s5t)"/><circle r="7" fill="url(#s5g)"/></g></g>
+  <g fill="#FFB347">
+    <circle class="flick" cx="737" cy="372" r="9" opacity=".6"/>
+    <circle class="flick" cx="762" cy="372" r="9" opacity=".6" style="animation-delay:-.9s"/>
+    <circle class="flick" cx="865" cy="372" r="8" opacity=".6" style="animation-delay:-1.8s"/>
+    <circle class="flick" cx="618" cy="384" r="8" opacity=".6" style="animation-delay:-2.4s"/>
+  </g>
+</svg>
+    <div class="mask"></div>
+    <div class="pub">DREAM SOLUTION · 사업자 아침 브리핑</div>
+    <div class="date">2026년 12월 11일 금요일</div>
+    <div class="spacer"></div>
+    <div class="quote">
+      <h1>하늘은 스스로<br>돕는 자를<br>돕는다.</h1>
+      <div class="who">속담</div>
+    </div>
+    <div class="one">간밤 뉴욕증시가 <b>3% 안팎 급락</b>했고, 어제 코스피는 <b>1.71% 상승</b> 마감했습니다. 오늘 마감 공고를 포함해 <b>이번 주 마감 공고 6건</b>을 확인하세요.</div>
+  </header>
+
+  <nav class="nav">
+    <a href="#fund">정책자금</a>
+    <a href="#pick">추천 뉴스</a>
+    <a href="#grants">지원사업 공고</a>
+    <a href="#hot">관심 뉴스 10</a>
+    <a href="#market">증시</a>
+    <a href="#econ">경제</a>
+    <a href="#luck">띠별 운세</a>
+  </nav>
+
+  <!-- 1. 정책자금 브리핑 -->
+  <section id="fund">
+    <div class="sh"><h2>💰 정책자금 브리핑</h2><span class="meta">12월 11일 기준</span></div>
+    <div class="status">
+      <div class="st"><div class="org">중진공 (중소기업)</div><div class="val wait">내년도 공고 대기</div><div class="txt">2027년 접수 일정은 공식 공고 확인 필요</div></div>
+      <div class="st"><div class="org">소진공 (소상공인)</div><div class="val wait">내년도 공고 대기</div><div class="txt">연초 공고가 통례, 소상공인정책자금 누리집 확인</div></div>
+    </div>
+    <ul class="news">
+      <li><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBWaDE3eHhlaHlXdzVPRXNpWDRrOWtVVC12THZCMTRhY193WHFnREZTd21Cc3R1VWk3bjk3blJLV2JmUmoyWkhLajJqb2RoUWI1ZHhXS3pNZVYxb0pWT0NDT0R0Vkhxekxidy1v?oc=5" target="_blank" rel="noopener">
+        <div class="t"><span class="tag fund">수출</span>중기부, 내년 수출지원사업 8,053억원 편성</div>
+        <div class="d">내년 중소기업 수출지원 예산이 8,053억원으로 잡혔고, 수출바우처 예산은 두 배 이상으로 늘었다고 합니다. 수출을 준비하는 사업자는 통합공고 일정을 살펴볼 만합니다.</div>
+        <div class="s">한국사회복지저널 · 기호일보</div></a></li>
+      <li><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE16X2duRmhvWHNDMjJzZ2JkZXh1TWp1WEdBaE9kb1g4cnBTNmN1ckNLU2hQam5EdVh4bjJseGVlNV9xQ3RCblJOdVVMMGFneEQz?oc=5" target="_blank" rel="noopener">
+        <div class="t"><span class="tag fund">통합공고</span>2027년 중소기업 수출지원사업 통합공고 정리</div>
+        <div class="d">내년 수출지원사업을 한꺼번에 모아 살펴볼 수 있게 정리한 기사입니다. 지원 대상과 일정은 각 기관 공고 원문에서 확인하세요.</div>
+        <div class="s">경남포스트</div></a></li>
+      <li><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9WSnRkUV9jeFQtaFRNU1kxNTZRQ3Y4dWR2RlR6VTBkZ2VtaExkRnZkeHRDREJaTmgyV2wxR2JaUXFFQ3R5engxWWlXRzM4dUN2NEVLZHlfWGMtTG1zaFJqMmRCSENOdVIzdVNfMTgxTElNUQ?oc=5" target="_blank" rel="noopener">
+        <div class="t"><span class="tag fund">설명회</span>2027년 스마트공장 구축 지원사업 설명회 개최</div>
+        <div class="d">내년도 스마트공장 구축 지원사업을 소개하는 설명회가 열린다는 소식입니다. 제조 현장의 자동화·디지털화를 고민하는 기업에 해당합니다.</div>
+        <div class="s">웹이코노미</div></a></li>
+      <li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE91Vm5lMGpFLVRtY1FzbWRQV3dEVkY1OTVsMTlkWmhiNWswbGIxZzd6U0E4SHZHSE1iWkpXUUo0LUhGYU5ldExRV21uN1BzRXdEbE95akNoVzk5OHYyODc0QkRFczI1aXZyQ2hNaUxrcw?oc=5" target="_blank" rel="noopener">
+        <div class="t"><span class="tag fund">보증</span>신용보증기금, 서울 6개 대학과 청년창업 지원협의체 출범</div>
+        <div class="d">신보가 서울 소재 대학 여섯 곳과 협의체를 꾸려 청년 창업을 함께 돕기로 했습니다.</div>
+        <div class="s">경북일보</div></a></li>
+    </ul>
+    <div class="fnews">
+      <div class="fh">📰 최신 정책자금 뉴스 10건<small>12/10부터 · 12/11 08:20 수집</small></div>
+      <ul>
+        <li><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBWaDE3eHhlaHlXdzVPRXNpWDRrOWtVVC12THZCMTRhY193WHFnREZTd21Cc3R1VWk3bjk3blJLV2JmUmoyWkhLajJqb2RoUWI1ZHhXS3pNZVYxb0pWT0NDT0R0Vkhxekxidy1v?oc=5" target="_blank" rel="noopener"><span class="ty g">무상지원</span><div><div class="ft">중기부, 내년 수출지원사업 8053억 원 편성…수출바우처 두 배 확대</div><div class="fs">한국사회복지저널 · 12/11 07:13</div></div></a></li>
+        <li><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE16X2duRmhvWHNDMjJzZ2JkZXh1TWp1WEdBaE9kb1g4cnBTNmN1ckNLU2hQam5EdVh4bjJseGVlNV9xQ3RCblJOdVVMMGFneEQz?oc=5" target="_blank" rel="noopener"><span class="ty g">무상지원</span><div><div class="ft">한눈에 보는 2027년 중소기업 수출지원사업 통합공고</div><div class="fs">경남포스트 · 12/11 06:00</div></div></a></li>
+        <li><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1nUHdHTEVDQ0VOWEZsUHdPdTVwaFp2ZWJ6b1Q3LWtZWllpa0Z2aHhvQmNhVGRQaGVQTWFjQ1U1ZzhZN0psMWg3ODl3a3hPU1FlWFp3ZmJPbmUxYzBtUGZPbHBfWUM3bXMwR2c?oc=5" target="_blank" rel="noopener"><span class="ty">자금·대출</span><div><div class="ft">시흥시, 신한은행·경기신용보증재단과 소상공인 금융지원 협약… 특례보증 40억 원 확보</div><div class="fs">의정일보 · 12/11 05:38</div></div></a></li>
+        <li><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KekNVLUJVanltNmlxNkt0VnRDcUloTFZKOF9jTmotbjQ5WlduSXkxYUk3Z1o2MUNrVVptV1ZaVWRvVFA1cHJ2eTY1UQ?oc=5" target="_blank" rel="noopener"><span class="ty g">무상지원</span><div><div class="ft">지원사업 알리미 - 정부 지원사업 공고의 자격 조건을 원문 문장과 대조해 보여 주는 서비스</div><div class="fs">GeekNews · 12/11 00:28</div></div></a></li>
+        <li><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9WSnRkUV9jeFQtaFRNU1kxNTZRQ3Y4dWR2RlR6VTBkZ2VtaExkRnZkeHRDREJaTmgyV2wxR2JaUXFFQ3R5engxWWlXRzM4dUN2NEVLZHlfWGMtTG1zaFJqMmRCSENOdVIzdVNfMTgxTElNUQ?oc=5" target="_blank" rel="noopener"><span class="ty g">무상지원</span><div><div class="ft">2027년 스마트공장 구축 지원사업 설명회 개최</div><div class="fs">웹이코노미 · 12/10 22:24</div></div></a></li>
+        <li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE91Vm5lMGpFLVRtY1FzbWRQV3dEVkY1OTVsMTlkWmhiNWswbGIxZzd6U0E4SHZHSE1iWkpXUUo0LUhGYU5ldExRV21uN1BzRXdEbE95akNoVzk5OHYyODc0QkRFczI1aXZyQ2hNaUxrcw?oc=5" target="_blank" rel="noopener"><span class="ty">자금·대출</span><div><div class="ft">신용보증기금·서울 6개 대학, 청년창업 지원협의체 출범</div><div class="fs">경북일보 · 12/10 18:25</div></div></a></li>
+        <li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE8xZmJJOFNlRGdkc3NwQ0tsUERjbDhmRTAwMWk5azNRMVZ4UnVZcFJhbGoxdWZuWEZIRUwyZ1JvYWVPZVh2aGdrdFljN0kzWU5YSlExb1JPOHBwZFR4ekJ1dTJUdy0xZ0g3bG5kMWsxWQ?oc=5" target="_blank" rel="noopener"><span class="ty">자금·대출</span><div><div class="ft">세무부터 정책자금까지 한자리서…경산시, 소상공인 상담 확대</div><div class="fs">경북일보 · 12/10 17:15</div></div></a></li>
+        <li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBqZ0trTW9NVWRvZTg4eXV2LTNOcDh4Z2hrQ3dFNDF0VXREZnhlNGFlUUdFRjRhUkw0QnkxT3piaGQycEV1OGwwdERUVFppTkp5VWpwMkZISWc2UkJFLVdIZlh6dlhLN2VXbDllaA?oc=5" target="_blank" rel="noopener"><span class="ty">자금·대출</span><div><div class="ft">현대모비스, 하나은행·무보와 협력사 수출자금 3000억 보증...중견사엔 최대 400억</div><div class="fs">생생비즈플러스 · 12/10 15:44</div></div></a></li>
+        <li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBqZDFNQkhpOGtfLTZ3aFVIOU9zQWN0MG5Ecjdfa1NJeTh1bmpMV3J4cTVSRWRYdkxxanhOTTAtWl94YXNQYTlzZGFLTXdNTEVaR1ctOU1JdE5SclVucDhUa0NPRU9HeVQ1WEQxQlNmSQ?oc=5" target="_blank" rel="noopener"><span class="ty g">무상지원</span><div><div class="ft">내년 중기 수출지원 8천53억원…바우처 예산 두 배 이상 확대</div><div class="fs">기호일보 · 12/10 15:23</div></div></a></li>
+        <li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE44cE91aEF0UkJaVE9vck9DV21XdFU5Q0ljaHAtWHgtT0pFYzVPRDdiYndsNFkxbWJ1MHBhX1hMVHY0X2Q0LWtxbnB5RFVqd0k5ZGlRTWRHeHpZdlk?oc=5" target="_blank" rel="noopener"><span class="ty">자금·대출</span><div><div class="ft">‘대구 소상공인’ 지원 나선 신한은행…땡겨요 입점·저금리 대출 지원</div><div class="fs">에너지경제신문 · 12/10 15:21</div></div></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2. 추천 뉴스 -->
+  <section id="pick">
+    <div class="sh"><h2>📌 추천 뉴스</h2><span class="meta">자금 · 대출 · 무상지원</span></div>
+    <div class="tabs">
+      <input type="radio" name="tab" id="t1" checked>
+      <input type="radio" name="tab" id="t2">
+      <input type="radio" name="tab" id="t3">
+      <div class="tabbar"><label for="t1">자금</label><label for="t2">대출</label><label for="t3">무상지원</label></div>
+
+      <ul class="news panel p1">
+      <li><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1nUHdHTEVDQ0VOWEZsUHdPdTVwaFp2ZWJ6b1Q3LWtZWllpa0Z2aHhvQmNhVGRQaGVQTWFjQ1U1ZzhZN0psMWg3ODl3a3hPU1FlWFp3ZmJPbmUxYzBtUGZPbHBfWUM3bXMwR2c?oc=5" target="_blank" rel="noopener">
+        <div class="t"><span class="tag fund">경기</span>시흥시, 신한은행·경기신보와 소상공인 금융지원 협약</div>
+        <div class="d">특례보증 40억원 규모를 확보했다는 소식입니다. 지역 소상공인이 보증을 받기 쉬워질 수 있습니다.</div>
+        <div class="s">의정일보</div></a></li>
+      <li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE8xZmJJOFNlRGdkc3NwQ0tsUERjbDhmRTAwMWk5azNRMVZ4UnVZcFJhbGoxdWZuWEZIRUwyZ1JvYWVPZVh2aGdrdFljN0kzWU5YSlExb1JPOHBwZFR4ekJ1dTJUdy0xZ0g3bG5kMWsxWQ?oc=5" target="_blank" rel="noopener">
+        <div class="t"><span class="tag fund">상담</span>경산시, 세무부터 정책자금까지 소상공인 상담 확대</div>
+        <div class="d">한자리에서 세무와 정책자금 상담을 받을 수 있도록 상담 서비스를 넓힌다고 합니다.</div>
+        <div class="s">경북일보</div></a></li>
+      <li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE91Vm5lMGpFLVRtY1FzbWRQV3dEVkY1OTVsMTlkWmhiNWswbGIxZzd6U0E4SHZHSE1iWkpXUUo0LUhGYU5ldExRV21uN1BzRXdEbE95akNoVzk5OHYyODc0QkRFczI1aXZyQ2hNaUxrcw?oc=5" target="_blank" rel="noopener">
+        <div class="t"><span class="tag fund">청년창업</span>신보·서울 6개 대학 청년창업 지원협의체</div>
+        <div class="d">청년 창업가에게 보증과 창업 지원을 이어 주려는 협의체가 출범했습니다.</div>
+        <div class="s">경북일보</div></a></li>
+      </ul>
+
+      <ul class="news panel p2">
+      <li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBqZ0trTW9NVWRvZTg4eXV2LTNOcDh4Z2hrQ3dFNDF0VXREZnhlNGFlUUdFRjRhUkw0QnkxT3piaGQycEV1OGwwdERUVFppTkp5VWpwMkZISWc2UkJFLVdIZlh6dlhLN2VXbDllaA?oc=5" target="_blank" rel="noopener">
+        <div class="t"><span class="tag loan">수출자금</span>현대모비스·하나은행·무보, 협력사 수출자금 3,000억원 보증</div>
+        <div class="d">협력사 수출자금을 3,000억원 규모로 보증하고, 중견 협력사는 최대 400억원까지 지원받는다고 합니다.</div>
+        <div class="s">생생비즈플러스</div></a></li>
+      <li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE44cE91aEF0UkJaVE9vck9DV21XdFU5Q0ljaHAtWHgtT0pFYzVPRDdiYndsNFkxbWJ1MHBhX1hMVHY0X2Q0LWtxbnB5RFVqd0k5ZGlRTWRHeHpZdlk?oc=5" target="_blank" rel="noopener">
+        <div class="t"><span class="tag loan">대구</span>신한은행, 대구 소상공인에 땡겨요 입점·저금리 대출 지원</div>
+        <div class="d">배달앱 입점과 낮은 금리의 대출을 함께 지원하는 대구 지역 프로그램입니다.</div>
+        <div class="s">에너지경제신문</div></a></li>
+      <li><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1nUHdHTEVDQ0VOWEZsUHdPdTVwaFp2ZWJ6b1Q3LWtZWllpa0Z2aHhvQmNhVGRQaGVQTWFjQ1U1ZzhZN0psMWg3ODl3a3hPU1FlWFp3ZmJPbmUxYzBtUGZPbHBfWUM3bXMwR2c?oc=5" target="_blank" rel="noopener">
+        <div class="t"><span class="tag loan">특례보증</span>시흥시 소상공인 특례보증 40억원 확보</div>
+        <div class="d">신한은행·경기신용보증재단과의 협약으로 마련된 보증 재원입니다.</div>
+        <div class="s">의정일보</div></a></li>
+      </ul>
+
+      <ul class="news panel p3">
+      <li><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128175" target="_blank" rel="noopener">
+        <div class="t"><span class="tag grant">경기</span>경기 남부권 중소기업 개발·생산·판로 지원 4차</div>
+        <div class="d">기업당 2,000만원 한도입니다. 12월 14일(월)에 마감합니다.</div>
+        <div class="s">기업마당</div></a></li>
+      <li><a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128184" target="_blank" rel="noopener">
+        <div class="t"><span class="tag grant">청년농</span>하동군 2027년 청년창업농 맞춤형 지원</div>
+        <div class="d">개소당 6억원 이내를 지원합니다. 12월 18일(금)에 마감합니다.</div>
+        <div class="s">기업마당</div></a></li>
+      <li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBqZDFNQkhpOGtfLTZ3aFVIOU9zQWN0MG5Ecjdfa1NJeTh1bmpMV3J4cTVSRWRYdkxxanhOTTAtWl94YXNQYTlzZGFLTXdNTEVaR1ctOU1JdE5SclVucDhUa0NPRU9HeVQ1WEQxQlNmSQ?oc=5" target="_blank" rel="noopener">
+        <div class="t"><span class="tag grant">수출</span>내년 중기 수출지원 8,053억원…바우처 예산 두 배 이상</div>
+        <div class="d">수출바우처 예산이 크게 늘어 수출 준비 기업에게 반가운 소식입니다.</div>
+        <div class="s">기호일보</div></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. 지원사업 공고 -->
+  <section id="grants">
+    <div class="sh"><h2>📢 지원사업 공고</h2><span class="meta">신규 3 · 이번 주 마감 6</span></div>
+
+    <div class="gsub">✨ 신규 공고 <span class="cnt">12월 7일(월) 등록</span></div>
+    <a class="grant" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128184" target="_blank" rel="noopener">
+      <div class="dday"><b>D-7</b><span>12/18</span></div>
+      <div><div class="gt"><span class="tag new">신규</span>하동군 2027 청년창업농 맞춤형 지원</div><div class="amt"><small>개소당 최대</small>6억원</div><div class="gd">경남 하동군</div></div></a>
+    <a class="grant" href="https://pms.gtp.or.kr/web/business/webBusinessView.do?b_idx=172357" target="_blank" rel="noopener">
+      <div class="dday"><b>D-20</b><span>12/31</span></div>
+      <div><div class="gt"><span class="tag new">신규</span>양평군 「매력양평몰」 입점·할인쿠폰 지원</div><div class="amt none">지원 금액은 공고에서 확인</div><div class="gd">경기 양평군</div></div></a>
+    <a class="grant" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128212" target="_blank" rel="noopener">
+      <div class="dday"><b>D-20</b><span>12/31</span></div>
+      <div><div class="gt"><span class="tag new">신규</span>2027 Central Market H·E·B 입점 지원</div><div class="amt none">지원 금액은 공고에서 확인</div><div class="gd">산업통상부</div></div></a>
+    <p class="note">청년어촌정착 지원(강릉·강화·제주·울산 북구·옹진)도 새로 올라왔습니다.</p>
+
+    <div class="gap"></div>
+    <div class="gsub">⏰ 이번 주 마감 <span class="cnt">12/11 ~ 12/18</span></div>
+    <a class="grant" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128044" target="_blank" rel="noopener">
+      <div class="dday soon"><b>D-day</b><span>12/11 금</span></div>
+      <div><div class="gt">중소기업·소상공인 포장재 지원</div><div class="amt"><small>기업당 최대</small>180만원</div><div class="gd">경상북도 · 오늘 마감</div></div></a>
+    <a class="grant" href="https://www.kotra.or.kr/subList/20000020753/subhome/bizAply/selectBizMntInfoDetail.do?&amp;dtlBizMntNo=26CN04S&amp;cpbizYn=N" target="_blank" rel="noopener">
+      <div class="dday soon"><b>D-3</b><span>12/14 월</span></div>
+      <div><div class="gt">중국 헤이롱장성 유통망 입점·판촉 지원(하얼빈)</div><div class="amt none">지원 금액은 공고에서 확인</div><div class="gd">KOTRA</div></div></a>
+    <a class="grant" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128175" target="_blank" rel="noopener">
+      <div class="dday soon"><b>D-3</b><span>12/14 월</span></div>
+      <div><div class="gt">경기 남부권 개발·생산·판로 맞춤 지원 4차</div><div class="amt"><small>최대</small>2,000만원</div><div class="gd">경기도</div></div></a>
+    <a class="grant" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121288" target="_blank" rel="noopener">
+      <div class="dday"><b>D-6</b><span>12/17 목</span></div>
+      <div><div class="gt">부산 디지털커머스 라이브커머스 운영 지원</div><div class="amt"><small>업체당 최대</small>120만원</div><div class="gd">중소벤처기업부 · 부산</div></div></a>
+    <a class="grant" href="https://www.kotra.or.kr/subList/20000020753/subhome/bizAply/selectBizMntInfoDetail.do?&amp;dtlBizMntNo=26SS00F&amp;cpbizYn=N" target="_blank" rel="noopener">
+      <div class="dday"><b>D-7</b><span>12/18 금</span></div>
+      <div><div class="gt">AI 무역지원센터 buyKOREA 입점 지원</div><div class="amt none">지원 금액은 공고에서 확인</div><div class="gd">KOTRA</div></div></a>
+    <a class="grant" href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128184" target="_blank" rel="noopener">
+      <div class="dday"><b>D-7</b><span>12/18 금</span></div>
+      <div><div class="gt">하동군 2027 청년창업농 맞춤형 지원</div><div class="amt"><small>개소당 최대</small>6억원</div><div class="gd">경남 하동군</div></div></a>
+    <p class="note">마감일은 공고 기준이며, 신청 자격과 서류는 공고 원문에서 꼭 확인하세요.</p>
+  </section>
+
+  <!-- 4. 관심 뉴스 10 -->
+  <section id="hot">
+    <div class="sh"><h2>🔥 오늘의 관심 뉴스 10</h2><span class="meta">네이버 많이 본 뉴스</span></div>
+    <ol class="rank">
+      <li><span class="n">1</span><a href="https://n.news.naver.com/article/001/0016492955" target="_blank" rel="noopener"><div class="rt">초유의 대법원장 탄핵심판 시작, 헌재 주심 배당</div><div class="rs">한국일보 · 연합뉴스 · MBC · YTN · 조선일보 · 동아일보</div></a></li>
+      <li><span class="n">2</span><a href="https://n.news.naver.com/article/001/0016492939" target="_blank" rel="noopener"><div class="rt">한준호 의원 ‘골수 기증’ 논란, “성분 헌혈이었다” 사과</div><div class="rs">연합뉴스 · SBS · MBC · 조선일보 · 동아일보 · 경향신문</div></a></li>
+      <li><span class="n">3</span><a href="https://n.news.naver.com/article/001/0016492991" target="_blank" rel="noopener"><div class="rt">네타냐후 실각, 아이젠코트 이끄는 이스라엘 새 정부 출범</div><div class="rs">연합뉴스 · SBS · MBC · 연합뉴스TV · 머니투데이</div></a></li>
+      <li><span class="n">4</span><a href="https://n.news.naver.com/article/001/0016493035" target="_blank" rel="noopener"><div class="rt">뉴욕증시, AI 자금 불안과 긴축 우려에 3% 안팎 급락</div><div class="rs">연합뉴스 · 매일경제 · 머니투데이</div></a></li>
+      <li><span class="n">5</span><a href="https://n.news.naver.com/article/001/0016493023" target="_blank" rel="noopener"><div class="rt">이재용 회장 장남, UAE 군 복무 자원</div><div class="rs">연합뉴스 · 서울경제</div></a></li>
+      <li><span class="n">6</span><a href="https://n.news.naver.com/article/052/0002445170" target="_blank" rel="noopener"><div class="rt">다리 위에서 여성을 던진 20대 남성 체포</div><div class="rs">YTN · 매일경제</div></a></li>
+      <li><span class="n">7</span><a href="https://n.news.naver.com/article/020/0003768990" target="_blank" rel="noopener"><div class="rt">한국 인구 5,000만명 아래 시점, 2046년으로 5년 늦춰져</div><div class="rs">동아일보</div></a></li>
+      <li><span class="n">8</span><a href="https://n.news.naver.com/article/422/0000935188" target="_blank" rel="noopener"><div class="rt">겨울비 대부분 그쳐, 출근길 도로 살얼음·안개 주의</div><div class="rs">연합뉴스TV</div></a></li>
+      <li><span class="n">9</span><a href="https://n.news.naver.com/article/469/0000970756" target="_blank" rel="noopener"><div class="rt">5시간 동안 전화한 민원인의 정체는 AI</div><div class="rs">한국일보</div></a></li>
+      <li><span class="n">10</span><a href="https://n.news.naver.com/article/011/0004691760" target="_blank" rel="noopener"><div class="rt">기아 직원 선물에 현대차 노조 “우리는 왜 안 주나” 반발</div><div class="rs">서울경제</div></a></li>
+    </ol>
+    <p class="note">네이버 뉴스 언론사별 '많이 본 뉴스'에서 여러 언론에 함께 오른 주제를 중심으로 골랐습니다.</p>
+  </section>
+
+  <!-- 5. 전날 주식시장 -->
+  <section id="market">
+    <div class="sh"><h2>📈 전날 주식시장</h2><span class="meta">12월 10일(목) 마감</span></div>
+    <div class="tiles">
+      <div class="tile up"><div class="k">코스피</div><div class="v">5,351.09</div><div class="c">▲ 1.71%</div></div>
+      <div class="tile up"><div class="k">코스닥</div><div class="v">733.78</div><div class="c">▲ 1.26%</div></div>
+      <div class="tile up"><div class="k">원/달러</div><div class="v">1,321.2</div><div class="c">▲ 1.3원</div></div>
+      <div class="tile down"><div class="k">나스닥</div><div class="v">23,334.34</div><div class="c">▼ 3.03%</div></div>
+      <div class="tile down"><div class="k">S&amp;P 500</div><div class="v">7,046.57</div><div class="c">▼ 2.91%</div></div>
+      <div class="tile down"><div class="k">다우</div><div class="v">49,148.59</div><div class="c">▼ 3.13%</div></div>
+    </div>
+    <p class="mkline">국내는 10일 장 마감, 미국은 10일(현지 시간) 마감 기준입니다.</p>
+    <ul class="news">
+      <li><a href="https://www.newspim.com/news/view/20261210001022" target="_blank" rel="noopener">
+        <div class="t">[마감시황] 3% 급등했던 코스피…외국인 ‘팔자’에 5351.09 마감</div>
+        <div class="d">장 초반 3% 넘게 올랐다가 외국인 순매도로 상승폭이 줄었습니다. 미국 금리 결정을 앞둔 불확실성이 누그러지고 반도체주가 오른 영향이 언급됩니다.</div>
+        <div class="s">뉴스핌</div></a></li>
+      <li><a href="https://www.etoday.co.kr/news/view/2659629" target="_blank" rel="noopener">
+        <div class="t">뉴욕증시, AI·인플레이션·긴축 삼중고에 급락</div>
+        <div class="d">엔비디아가 투자한 AI 클라우드 업체의 데이터센터 공사 중단 소식과 연준의 추가 긴축 전망이 겹치며 3대 지수가 3% 안팎 떨어졌습니다. 반도체지수는 4%대 하락했습니다.</div>
+        <div class="s">이투데이</div></a></li>
+      <li><a href="https://news.nate.com/view/20261210n26740" target="_blank" rel="noopener">
+        <div class="t">FOMC 여파에 원·달러 1.3원 오른 1,321.2원 마감</div>
+        <div class="d">장 초반 달러 약세로 내렸다가 미국 금리 인상 소화 후 소폭 올랐습니다.</div>
+        <div class="s">네이트뉴스(뉴시스)</div></a></li>
+    </ul>
+    <p class="note">투자 판단이 아닌 시황 요약입니다. 특정 종목의 매수·매도를 권하지 않습니다.</p>
+  </section>
+
+  <!-- 6. 경제 뉴스 -->
+  <section id="econ">
+    <div class="sh"><h2>🏦 경제 뉴스</h2><span class="meta">금리 · 환율 · 지표</span></div>
+    <ul class="news">
+      <li><a href="https://www.news1.kr/finance/market-exr/6382891" target="_blank" rel="noopener">
+        <div class="t">미국 연준, 기준금리 연 4.00~4.25%로 0.25%p 인상</div>
+        <div class="d">위원 전원 찬성이었고 점도표에서는 내년 추가 인상을 예상한 위원이 많았습니다. 변동금리 대출이 있다면 이자 부담 변화를 살펴볼 때입니다.</div>
+        <div class="s">뉴스1</div></a></li>
+      <li><a href="https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&amp;menuNo=200643" target="_blank" rel="noopener">
+        <div class="t">한국은행 기준금리 연 3.25%</div>
+        <div class="d">11월 26일 0.25%p 올린 뒤 유지되고 있습니다. 12월에는 금융통화위원회 기준금리 결정이 없습니다.</div>
+        <div class="s">한국은행</div></a></li>
+      <li><a href="https://news.nate.com/view/20261210n26740" target="_blank" rel="noopener">
+        <div class="t">원·달러 환율 1,321.2원, 1,320원대 안팎 유지</div>
+        <div class="d">수입 원자재를 쓰거나 해외 결제가 잦은 사업자는 환율 변동 폭을 확인해 두면 좋습니다.</div>
+        <div class="s">네이트뉴스(뉴시스)</div></a></li>
+      <li><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBWaDE3eHhlaHlXdzVPRXNpWDRrOWtVVC12THZCMTRhY193WHFnREZTd21Cc3R1VWk3bjk3blJLV2JmUmoyWkhLajJqb2RoUWI1ZHhXS3pNZVYxb0pWT0NDT0R0Vkhxekxidy1v?oc=5" target="_blank" rel="noopener">
+        <div class="t">중기부 내년 수출지원 8,053억원, 수출바우처 두 배 확대</div>
+        <div class="d">수출 중소기업은 내년 통합공고에서 바우처 지원 조건을 미리 챙겨 볼 수 있습니다.</div>
+        <div class="s">한국사회복지저널</div></a></li>
+    </ul>
+  </section>
+
+  <!-- 7. 띠별 운세 -->
+  <section id="luck">
+    <div class="sh"><h2>🔮 띠별 운세</h2><span class="meta">12월 11일 일진</span></div>
+    <div class="ilgin">
+      <div class="pz">己未</div>
+      <div class="it"><b>기미일</b> · 부드러운 흙과 마른 흙이 어우러지는 날입니다. 서두르기보다 주변을 살피며 차분히 다지기 좋습니다.</div>
+    </div>
+    <div class="zodiac">
+      <div class="zd care"><div class="em">🐭</div><div><div class="zh"><span class="zn">쥐띠</span><span class="zy">60·72·84·96</span><span class="star">★★☆☆☆</span></div><div class="zt">오늘 일지와 서로 어긋나는 기운이라 사소한 말이 오해로 번지기 쉽습니다. 일과 사업에서는 새 약속보다 진행 중인 거래의 조건을 다시 확인하기 좋아요. 한 번 더 확인하는 습관이 오늘의 안전장치입니다.</div></div></div>
+      <div class="zd care"><div class="em">🐮</div><div><div class="zh"><span class="zn">소띠</span><span class="zy">61·73·85·97</span><span class="star">★★☆☆☆</span></div><div class="zt">마음과 일정이 부딪히기 쉬워 몸과 마음이 무거울 수 있는 날입니다. 일에서는 새로운 시도보다 기존 업무를 차분히 정리하는 편이 낫습니다. 오늘은 무리하지 않는 것이 이득입니다.</div></div></div>
+      <div class="zd"><div class="em">🐯</div><div><div class="zh"><span class="zn">범띠</span><span class="zy">62·74·86·98</span><span class="star">★★★☆☆</span></div><div class="zt">크게 좋고 나쁨 없이 평온하게 흐르는 하루입니다. 다음 주 일정과 할 일을 미리 적어 두면 한결 여유가 생겨요. 가볍게 걸으며 머리를 식혀 보세요.</div></div></div>
+      <div class="zd good"><div class="em">🐰</div><div><div class="zh"><span class="zn">토끼띠</span><span class="zy">63·75·87·99</span><span class="star">★★★★☆</span></div><div class="zt">오늘 기운과 어우러져 주변의 도움을 받기 좋은 날입니다. 거래처나 동료와 의견을 나누면 막혀 있던 일이 풀릴 수 있어요. 고마운 사람에게 짧은 인사를 건네 보세요.</div></div></div>
+      <div class="zd"><div class="em">🐲</div><div><div class="zh"><span class="zn">용띠</span><span class="zy">64·76·88·00</span><span class="star">★★★☆☆</span></div><div class="zt">특별한 변화 없이 무난하게 지나가는 날입니다. 하던 일을 꾸준히 이어 가면 안정감이 생겨요. 오후에 잠깐 쉬어 가면 집중력이 돌아옵니다.</div></div></div>
+      <div class="zd good"><div class="em">🐍</div><div><div class="zh"><span class="zn">뱀띠</span><span class="zy">65·77·89·01</span><span class="star">★★★★☆</span></div><div class="zt">함께하는 사람들과 손발이 잘 맞는 하루입니다. 혼자 끌어안고 있던 일을 나누면 속도가 붙어요. 따뜻한 말 한마디가 좋은 분위기를 이어 줍니다.</div></div></div>
+      <div class="zd good"><div class="em">🐴</div><div><div class="zh"><span class="zn">말띠</span><span class="zy">66·78·90·02</span><span class="star">★★★★★</span></div><div class="zt">오늘과 합이 드는 날이라 사람 사이의 일이 술술 풀립니다. 미뤄 둔 제안이나 연락을 꺼내 보면 반가운 답이 돌아올 수 있어요. 금요일의 마무리를 기분 좋게 해 보세요.</div></div></div>
+      <div class="zd"><div class="em">🐑</div><div><div class="zh"><span class="zn">양띠</span><span class="zy">67·79·91·03</span><span class="star">★★★☆☆</span></div><div class="zt">오늘의 기운과 같은 날이라 마음이 한쪽으로 쏠리기 쉽습니다. 새 일을 벌이기보다 하던 일을 꼼꼼히 마무리하는 편이 좋아요. 주변의 이야기를 한 번 더 들어 보세요.</div></div></div>
+      <div class="zd good"><div class="em">🐵</div><div><div class="zh"><span class="zn">원숭이띠</span><span class="zy">68·80·92·04</span><span class="star">★★★★☆</span></div><div class="zt">일이 하나씩 맞아떨어지는 흐름입니다. 미뤄 둔 견적이나 서류를 정리하기에 좋아요. 작은 성과도 스스로 칭찬해 주세요.</div></div></div>
+      <div class="zd good"><div class="em">🐔</div><div><div class="zh"><span class="zn">닭띠</span><span class="zy">69·81·93·05</span><span class="star">★★★★☆</span></div><div class="zt">주변의 도움과 좋은 소식이 따르는 날이에요. 궁금했던 제도나 공고를 확인해 보면 쓸모 있는 정보를 얻을 수 있습니다. 메모해 두면 다음 주에 도움이 됩니다.</div></div></div>
+      <div class="zd care"><div class="em">🐶</div><div><div class="zh"><span class="zn">개띠</span><span class="zy">70·82·94·06</span><span class="star">★★☆☆☆</span></div><div class="zt">서류나 약속에서 엇갈림이 생기기 쉬운 날입니다. 서명하거나 송금하기 전에 숫자와 이름을 다시 확인하세요. 오늘은 꼼꼼함이 가장 좋은 행운입니다.</div></div></div>
+      <div class="zd good"><div class="em">🐷</div><div><div class="zh"><span class="zn">돼지띠</span><span class="zy">71·83·95·07</span><span class="star">★★★★☆</span></div><div class="zt">마음이 통하는 사람들이 곁에서 힘이 되어 주는 날입니다. 새해 계획이나 하고 싶은 일을 적어 두기 좋아요. 따뜻한 차 한잔으로 하루를 마무리해 보세요.</div></div></div>
+    </div>
+    <p class="note">재미로 보는 참고용 운세입니다.</p>
+  </section>
+
+  <footer>
+    <b>드림솔루션 사업자 아침 브리핑</b><br>
+    공개된 공고와 언론 보도를 요약한 정보 자료입니다.<br>
+    지원 자격·금리·마감일은 각 기관 공고 원문을 확인하세요.<br>
+    기사 요약 출처: 각 언론사 · 공고 출처: 기업마당, 소상공인24, 각 기관
+  </footer>
+</div>
+</body>
+</html>
